@@ -271,12 +271,12 @@ def balanced_td(s, start):
 
 
 def parse_rows(html):
-    allt = [m.start() for m in re.finditer(r'<table class="wikitable', html)]
     tbl = [m.start() for m in re.finditer(r'<table class="wikitable overflowScroll sortable">', html)]
     if len(tbl) < 2:
         raise RuntimeError("퍽 테이블(survivor/killer)을 찾지 못함 — 위키 구조 변경?")
     surv_start, kill_start = tbl[0], tbl[1]
-    kill_end = next(t for t in allt if t > kill_start)
+    next_section = re.compile(r'<h[1-3]\b').search(html, kill_start)
+    kill_end = next_section.start() if next_section else len(html)
 
     rows = []
     # 아이콘 파일명은 'IconPerks_'/'IconsPerks_' 또는 접두사 붙은 'T_UI_iconsPerks_'

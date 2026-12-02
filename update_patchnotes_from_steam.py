@@ -148,7 +148,7 @@ def perks_mentioned(body, idx):
     return found
 
 
-PERK_SECTION_RE = re.compile(r'perk\s+(?:updates?|changes?)|(?:killer|survivor)\s+perks?\s*$', re.I)
+PERK_SECTION_RE = re.compile(r'perk\s+(?:updates?|changes?)|(?:killer|survivor)\s+perks?\s*:?$', re.I)
 
 
 def perks_changed(blocks, idx):
@@ -160,16 +160,16 @@ def perks_changed(blocks, idx):
     """
     out, inside = [], False
     for b in blocks:
-        if b['t'] in ('h2', 'h3'):
-            inside = bool(PERK_SECTION_RE.search(re.sub(r'<[^>]+>', '', b['html']).strip()))
+        label = re.sub(r'<[^>]+>', '', b['html']).strip()
+        if b['t'] in ('h2', 'h3') or (b['t'] == 'p' and PERK_SECTION_RE.fullmatch(label.removeprefix('New '))):
+            inside = bool(PERK_SECTION_RE.search(label))
             continue
-        if not inside or b['t'] != 'li' or b.get('lvl', 0) != 0:
+        if not inside or b['t'] not in ('p', 'li') or b.get('lvl', 0) != 0:
             continue
         # 이름 뒤에 (Rework), 설명, 중첩 <i> 등이 붙는 공지도 있다.
         m = re.match(r'\s*<b>(.+?)</b>', b['html'])
-        if not m:
-            continue
-        pid = idx.get(nkey(re.sub(r'<[^>]+>|\(.*?\)', '', m.group(1)).rstrip(': ')))
+        name = m.group(1) if m else label
+        pid = idx.get(nkey(re.sub(r'<[^>]+>|\(.*?\)', '', name).rstrip(': ')))
         if pid and pid not in out:
             out.append(pid)
     return out

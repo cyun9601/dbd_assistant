@@ -17,6 +17,9 @@
 import json
 import re
 import urllib.request
+from pathlib import Path
+
+import paths
 
 BASE = "https://nightlight.gg"
 # Cloudflare 가 UA 없는 요청을 403 으로 막으므로 브라우저 UA 를 보낸다.
@@ -40,9 +43,14 @@ def fetch_usage(timeout=20):
      "survivor": {...}}
     rate 는 killer=kill_rate, survivor=escape_rate.
     """
+    # NightLight는 핫픽스들을 같은 챕터/미드챕터 통계로 묶는다.
+    notes = json.loads(Path(paths.bundle_path("patchnotes.json")).read_text(encoding="utf-8"))
+    patch = next(n["version"] for n in notes["patches"]
+                 if not n["ptb"] and "preview" not in n["title"].lower()
+                 and re.fullmatch(r"\d+\.\d+\.0", n["version"]))
     out = {}
     for role in ("killer", "survivor"):
-        d = json.loads(_get(f"{BASE}/api/v1/stats/global/{role}-perks", timeout))["data"]
+        d = json.loads(_get(f"{BASE}/api/v1/stats/global/{role}-perks?patch={patch}", timeout))["data"]
         rate_key = "kill_rate" if role == "killer" else "escape_rate"
         perks = {
             str(p["id"]): {

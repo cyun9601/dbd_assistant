@@ -1,9 +1,3217 @@
 {
  "source": "Steam 공식 공지 (Dead by Daylight)",
  "source_url": "https://store.steampowered.com/news/app/381210",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-02",
  "note": "본문은 공식 원문(영어) 그대로입니다 — Steam 에 한국어판 공지가 없습니다.",
  "patches": [
+  {
+   "id": "692027103749606278",
+   "version": "10.3.1",
+   "title": "10.3.1 | Bugfix Patch",
+   "date": "2026-12-01",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/692027103749606278",
+   "perk_ids": [
+    "Best_Gift_Ever"
+   ],
+   "perk_updates": [
+    "Best_Gift_Ever"
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "html": "<b>Content</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>New Survivor Perks:</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Best Gift Ever</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "At the start of the trial, you earn <b>4/5/6 Tokens</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "The first time you drop an Item of each type, spend <b>1 Token</b>, then the dropped item is consumed. Then, based on the item type:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Flashlight - Whenever you pallet-stun the Killer, they are also blinded for <b>2s</b>. <i>(was \"whenever you stun the Killer\")</i>",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Fog Vial - Whenever you fast-vault, for <b>5s</b>, your scratch marks disappear <b>50%</b> faster.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Key - You gain <b>+1 </b>rummage on each chest.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Map - Auras you see for a duration last <b>+1s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Medkit - While healing another Survivor, you also gain healing progress at <b>25%</b> speed.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Toolbox - You see the Auras of the <b>3 </b>Generators closest to each other.",
+     "lvl": 2
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Best Gift Ever's Flashlight-related effect directly impacted the use of The Deathslinger and other Killers' Powers, so we have made it so the blinding effect only applies on pallet-stuns.</i>"
+    },
+    {
+     "t": "h2",
+     "html": "<b>Features</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Systems</b>"
+    },
+    {
+     "t": "li",
+     "html": "Discord Integration: Polished Friend Link Status invite edge cases.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Minor tweaks to Label Tooltips using text view data.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Added disabled state to add-on widgets in the HUD.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Audio</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the water sound effect of the Pools of Devotion stopped looping after an interaction during a Trial as The Plague.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The First's voice lines failed to play during a Trial.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors could not hear The Animatronic's voice lines during a Mori when the Killer used non-Legendary cosmetics.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Tome 25 Memory Fragment entries played the wrong voice recordings and The Void Inside entries displayed incorrect text.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the hatch closing sound effect played when The Dredge snuffed out a Blessed Totem.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's footstep sound effects played too frequently when walking slowly while charging his Toys.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where sound effects for leveling up, claiming nodes, automatic claims, Entity apparitions, and Entity blocks were missing from the Bloodweb.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where using Slice and Dice next to a window could disable The Good Guy’s Power for the rest of the Trial.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Characters</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with 2B's overall proportions, head/face proportions and hair.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Animatronic's audio does not play for Survivors during a Mori",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Nicolas Cage's teeth clip through his top lip during The Krasue's Mori.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed several clipping issues on Nancy Wheeler's Battle Ready outfit.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Krasue played The Trapper's grab animation when interrupting a Survivor in Head Mode.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Artist's Hemorrhage and Mangled status effects were missing when injuring a Survivor with a Dire Crow and the Thorny Nest add-on equipped.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where \"Protection\" score events could be triggered by The Deathslinger by simply shooting the Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier using the Flamethrower on downed Survivors awarded the \"Playing With Fire\" score event.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier and a Survivor would slide when a grab happened as Deep Wounds ran out.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Judgment's camera remained stuck next to a Survivor when using the Searcher's Pendant in Exile with a Flashlight equipped.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Cenobite's Lament Configuration briefly moved to a Survivor's hand after completing the interaction.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's pair of glasses could be missing during the Finisher Mori animation.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Dredge could become invisible when teleporting to its Remnant during the Night Cycle outside of the visible range of Survivors.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where multiple Killer Powers were unable to trigger the \"Protection\" Score Events.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Gameplay</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors with high latency could get permanently stuck inside some of the lockers in the Basement.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a Survivor who entered a locker just before being downed by Deep Wound could stay inside the locker.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Environment/Maps</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Garden Of Joy where The Houndmaster's dog could not vault a window.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where Killers could land on top of blocking assets.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where players could land on top of the generator next to the fountain.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Dead Dawg Saloon where The Houndmaster's dog could not vault a window.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where players could land on top of a pallet in the atrium.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where The Nurse could Blink outside of the environment.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Perks</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Insidious prevented chases from starting while its Undetectable effect was active.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Mad Grit could prevent a carried Survivor from escaping The Good Guy, who could no longer attack.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Kill Spree's external perk icon was missing when a Mori was performed after Survivors used Shoulder the Burden.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the effects of Down to the Last remained active after being sacrificed.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where items were unaffected by Best Gift Ever when dropped by Franklin's Demise while also holding a Killer item.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Quests</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Tome Challenge 'Fly Away' was unable to be completed.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where unlinked users cannot join a lobby via a Discord friend request if users are not friends in Dead by Daylight/Steam.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with overlapping text in the Don't Fret pop-up in four languages.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where EULA links do not open when using a controller on a PC platform.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where users banned for fraud had placeholder text as the ban reason in the popup.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the text \"Streamer Mode\" overlaps on \"Tab Match Details\" when entering a Trial using Streamer Mode and resolution 1920x1200",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with incorrect scaling animation when the Entity consumes nodes in the Bloodweb.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where animations in the Bloodweb purchases, Prestige and introduction were slower.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Systems</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors could get stuck in the online lobby/tally screen when the Killer disconnects.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Known Issues</b>"
+    },
+    {
+     "t": "li",
+     "html": "If a player levels up a character Bloodweb by 50 or more levels, they will receive a Bloodweb error and be sent back to the first interactive screen. The Bloodweb will still be leveled up when returning to the same character.<b> </b>",
+     "lvl": 0
+    }
+   ]
+  },
+  {
+   "id": "692027037309730972",
+   "version": "10.3.0",
+   "title": "10.3.0 | Terrifier Patch Notes",
+   "date": "2026-11-24",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/692027037309730972",
+   "perk_ids": [
+    "Laughingstock",
+    "Kill_Spree",
+    "Funny_Business",
+    "Valkyries_Rage",
+    "Shared_Trauma",
+    "Best_Gift_Ever",
+    "Dark_Sense",
+    "Calm_Spirit",
+    "Slippery_Meat",
+    "K36P03",
+    "Monstrous_Shrine",
+    "K41P01",
+    "Whispers"
+   ],
+   "perk_updates": [
+    "Laughingstock",
+    "Kill_Spree",
+    "Funny_Business",
+    "Valkyries_Rage",
+    "Shared_Trauma",
+    "Best_Gift_Ever",
+    "Dark_Sense",
+    "Calm_Spirit",
+    "Slippery_Meat",
+    "K36P03",
+    "Monstrous_Shrine",
+    "K41P01",
+    "Whispers"
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "html": "<b>Content</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>New Killer: The Terrifier</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>POWER: BAG OF TOYS</b> Hold the Ability Button to open the <b>Bag of Toys</b> and choose from <b>2 Toys</b>. New <b>Toys</b> are randomly available each time the bag is opened. Closing the bag triggers a 10s cooldown."
+    },
+    {
+     "t": "p",
+     "html": "<b>SPECIAL ITEMS: TOYS</b> Each <b>Toy</b> is single-use. <b>Acid Bottle</b> Hold Power Button to aim, then press Attack Button to throw an <b>Acid Bottle</b> which breaks on impact, creating an <b>Acid Puddle</b> that lasts for 1.5s. Inflicts <b>Torture</b> on injured Survivors. If a wall is hit with an <b>Acid Bottle</b>, a puddle will form at its base, so long as the impact point is below 8m."
+    },
+    {
+     "t": "p",
+     "html": "<b>Flamethrower</b> Hold Power Button to ready, then press Attack Button to unleash a stream of <b>Flames.</b> Inflicts <b>Torture</b> on injured Survivors. Burning <b>Flames</b> ignite the environment for up to 6s, as well as Generators, Windows, and Downed Pallets for 6s."
+    },
+    {
+     "t": "p",
+     "html": "<b>Handgun</b> Hold Power Button to aim, then press Attack Button to fire a single round. Inflicts <b>Torture</b> on injured Survivors."
+    },
+    {
+     "t": "p",
+     "html": "<b>Flail </b>Hold Power Button to wield the <b>Flail</b>, then press Attack Button to strike. Inflicts <b>Torture</b> on injured Survivors."
+    },
+    {
+     "t": "li",
+     "html": "5m range.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Strikes over Window vaults, Pallets, and short objects.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Bike Horn</b> Hold Power Button to ready, then press Attack Button to squeeze the <b>Bike Horn,</b> detecting Survivors within a 6m radius and an unlimited forward range. A detected Survivor is revealed by a loud noise notification. If multiple Survivors are detected, they are afflicted with Oblivious and Killer Instinct reveals their locations. When a Tortured Survivor is detected, the duration of their affliction is reset. Unlike other Toys, the <b>Bike Horn</b>'s <b>Deadliness</b> increases when it detects multiple Survivors. At maximum <b>Deadliness</b>, detected Survivors who are repairing or healing have their interactions interrupted with an instant 5% regression to repair progress and 5% regression to healing progress."
+    },
+    {
+     "t": "p",
+     "html": "<b>Toys</b> damage healthy Survivors and inflict injured Survivors with <b>Torture</b>. Hit a <b>Tortured</b> Survivor with a different <b>Toy</b> to down them. Inflicting <b>Torture</b> increases a <b>Toy</b>'s <b>Deadliness</b> by 1 point. At maximum <b>Deadliness</b>, a <b>Toy</b> both injures and inflicts <b>Torture</b> on a healthy Survivor and downs injured Survivors. However, the amount of points for all other Toys to reach maximum <b>Deadliness</b> increases by 1."
+    },
+    {
+     "t": "p",
+     "html": "The <b>Torture</b> affliction lasts for 40s, or until the Survivor returns to a healthy state or is downed."
+    },
+    {
+     "t": "p",
+     "html": "The duration of <b>Torture</b> is reset when hit by the same <b>Toy</b>. <b>SPECIAL ACTION: TAUNT</b> When a different <b>Toy</b> hits a <b>Tortured</b> Survivor, they are downed and afflicted with <b>Terrified</b>. Tap Ability Button within 6m of a <b>Terrified</b> Survivor in the dying state to <b>Taunt</b> them, increasing the <b>Deadliness</b> of all <b>Toys</b> by 1 point. This removes the Survivor’s <b>Terrified</b> state. Hooked Survivors will be automatically <b>Taunted</b>."
+    },
+    {
+     "t": "p",
+     "html": "<b>New Killer Perks:</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Laughingstock</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Survivors within <b>12m </b>of a completed Generator:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Gain <b>Exhausted</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Gain <b>Oblivious</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "When they leave this range, the effect lingers for <b>3/4/5s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You see the Auras of completed Generators.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Kill Spree</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "When all remaining Survivors have 2 Hook States and all Generators are completed, you can kill Survivors.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "While killing a Survivor,<b> </b>both Exit Gate Switches are blocked. Whenever you finish killing a Survivor, this ends after <b>12/16/20s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Funny Business</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Whenever you damage a Generator, you gain <b>10%</b> <b>Haste </b>for <b>10s </b>and one of the following occurs at random:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You retain your <b>10%</b> <b>Haste </b>for <b>5s </b>longer.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "You get stunned for <b>2s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "The affected Generator is blocked for <b>30s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Confetti! But nothing happens.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Cooldown: <b>60/50/40s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "The same effect cannot happen twice in a row.",
+     "lvl": 1
+    },
+    {
+     "t": "h3",
+     "html": "<b>New Survivor: Sienna Shaw</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>New Survivor Perks:</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Valkyrie's Rage</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "After being chased for <b>40/35/30s</b>, the next time you pallet-stun the Killer, they are stunned for <b>75%</b> longer.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Shared Trauma</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Whenever you take a protection hit, all Survivors within <b>12m </b>recover from <b>Exhausted </b>while running for <b>30/35/40s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Within <b>32m</b>, you see the Auras of <b>Exhausted </b>Survivors.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Best Gift Ever</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "At the start of the trial, you earn <b>4/5/6 Tokens</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "The first time you drop an Item of each type, spend <b>1 Token</b>, then the dropped item is consumed (by the Entity). Then, based on the item type:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Flashlight - Whenever you stun the Killer, they are also blinded for <b>2s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Fog Vial - Whenever you fast-vault, for <b>5s</b>, your scratch marks disappear <b>50%</b> faster.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Key - You gain <b>+1 </b>rummage on each chest.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Map - Auras you see for a duration last <b>+1s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Medkit - While healing another Survivor, you also gain healing progress at <b>25%</b> speed.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Toolbox - You see the Auras of the <b>3 </b>Generators closest to each other.",
+     "lvl": 2
+    },
+    {
+     "t": "h3",
+     "html": "<b>New Map: Hartshorne Mall</b>"
+    },
+    {
+     "t": "li",
+     "html": "Introducing The Subdivisions realm with the Hartshorne Mall, a new environment loaded with lore where players can experience a new environment in Dead by Daylight. \"Dwight was no older than five when he lost his parents in the Hartshorne Mall. A place that was once a magical escape twisted into something more horrifying. He ducked behind a door marked 'Employees Only', and found himself somewhere completely different: somewhere quiet, but no less disturbing. Something called out to him. He followed the call... and woke up at home, his parents pleading him to tell where he went. He did not answer. He could not remember.\"",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Content Updates</b>"
+    },
+    {
+     "t": "p",
+     "html": "<i>With the 10.2.0 patch, we released a lot of perk updates. We're making a few changes to some of them. We were conservative with some of the numbers and after reviewing, we felt they could be buffed further.</i>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Survivor Perk Updates</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Dark Sense</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "When the trial starts, and after a Generator is completed, you earn <b>1 Token</b>, up to <b>5</b>. <i>(NEW)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "When the Killer gets within <b>20m </b>of you, spend <b>1</b> <b>Token</b>. Then, for the next <b>13/14/15s</b>:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You see the Aura of Pallets and Windows within <b>32m</b>",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "You see the Auras of other Survivors.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "You see the Killer's Aura.",
+     "lvl": 2
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Dark Sense was updated as a generic alternative to reveal pallets and windows within a radius. In 10.2.0, it activated upon generator completion, meaning if it didn't get a chance to trigger, players would lose value. With this PTB, we are adding a token system to allow players to have more chances to activate the perk.</i>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Calm Spirit</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "You do not scare Crows or scream.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You bless and cleanse Totems, and unlock Chests silently, and <b>23/24/25%</b> faster. <i>(was 8/9/10%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Slippery Meat</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Other Survivors unhook you <b>65/70/75%</b> faster. <i>(was 90/95/100%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Whenever you are unhooked, you gain <b>7%</b> more <b>Haste</b>. <i>(was 5%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Slippery Meat had the possibility to eliminate risk for the Survivor unhooking you. With this PTB, we are shifting some of its strength from the Unhook Speed to the Haste bonus after being Unhooked.</i>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Killer Perk Updates</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Dark Arrogance</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "You basic-vault Windows <b>15%</b> faster. <i>(was 15/20/25%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Your successful basic-attack cooldown is <b>13/14/15%</b> shorter. <i>(was all forms of basic-attack recovery and 10%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Whenever you are blinded or Pallet-stunned the duration is <b>15%</b> longer. <i>(was 25%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Dark Arrogance regained its successful basic-attack cooldown in 10.2.2, but we felt it could be buffed a little further. To offset this, we're reducing the vault speed bonus while also decreasing the penalty to blinds and pallet stuns.</i>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Scourge Hook: Monstrous Shrine</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "When the trial starts:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>4</b> random hooks become Scourge Hooks.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "The Basement Hooks become Scourge Hooks.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "While you are at least <b>24m </b>away from a Survivor on a Scourge Hook, Generators not being repaired regress at <b>200%</b> speed. <i>(was 150/175/200%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "When the Survivor is no longer hooked this effect ends in <b>20/25/30s</b>. <i>(NEW)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Ravenous</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The first time you hook each Survivor, you earn <b>1 Token</b>. For each token:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Gain <b>4% Haste</b> while carrying Survivors.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Hook Survivors <b>4%</b> faster.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "When you have <b>4 Tokens</b>, all Survivors:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Scream.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Gain Exposed for <b>60/65/70s</b>. <i>(was 80/85/90s)</i>",
+     "lvl": 2
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Once upon a time, Vigil drastically decreased a lot of status effects, including Exposed. In a post-Vigil world, we felt the Exposed duration was a little too long.</i>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Whispers</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "While within <b>28/26/24m</b> of a Survivor, you randomly hear whispers.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "While outside of <b>28/26/24m</b> of a Survivor, you gain <b>7% Haste</b>. <i>(was 5%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "h2",
+     "html": "<b>Features</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Gore Customization</b>"
+    },
+    {
+     "t": "p",
+     "html": "You can now customize the gore settings under the Gameplay tab in the Settings menu."
+    },
+    {
+     "t": "li",
+     "html": "<b>Death Sequences</b> can be toggled to reduce their goriness.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "<b>Natural Blood Color</b> can be toggled to a neutral green tone.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "<b>Regional Streamer Mode</b>, in addition to toggling the above, will anonymize all player information.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Mori System Update</b>"
+    },
+    {
+     "t": "p",
+     "html": "We have defined three distinct Mori categories to provide better activation constraints and also allow more flexibility in their artistic direction. These categories are:"
+    },
+    {
+     "t": "li",
+     "html": "Finisher Mori",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Power Mori",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Memento Mori offering and Perk Mori",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "Starting with The Terrifier, all upcoming Killers will adhere to this Mori system update."
+    },
+    {
+     "t": "li",
+     "html": "<b>NOTE:</b> Not all Killers have or will have a Power Mori, but rather that any Moris they do have will fall into these categories.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "Each Mori type is superseded by the one above it, as long as the trigger conditions are all met, meaning only a single \"Kill\" interaction prompt is available at one time."
+    },
+    {
+     "t": "p",
+     "html": "Activating all Moris will use a standardized keybinding of the Killer's Attack input."
+    },
+    {
+     "t": "p",
+     "html": "This system update will roll out to previously released Killers over time."
+    },
+    {
+     "t": "h3",
+     "html": "<b>Rummage</b>"
+    },
+    {
+     "t": "p",
+     "html": "With the introduction of several effects that allow Survivors to rummage chests, we wanted to make a slight improvement to the way these effects interacted together."
+    },
+    {
+     "t": "li",
+     "html": "Removed the Rummage limit applied to each Chest. <i>(was \"could only Rummage each chest a maximum of 1 time\")</i>",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Systems</b>"
+    },
+    {
+     "t": "li",
+     "html": "Implemented unified friends list.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Implemented Discord Account Integration.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Implemented Gore adjustment settings.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Integration polish on the Friends List.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Polish on Terrifier's Tool Widget.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Made some improvements to the Blood Web.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Visual improvements to the Tally screen.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Audio</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's Survivor-only lobby dialogue could be heard by Killers, with its subtitles displayed.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's voice line when opening an Exit Gate was missing, with only the subtitles appearing.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where several impact sound effects were missing when a Killer downed a Survivor during a chase with The Judgement.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw could not scream when infected by The Plague, as the infection sounds overrode her screams.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's hook screams were cut off abruptly.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where some of Sienna Shaw's 2D scream sounds did not play, including those for scares, hits, and being hooked.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Aurora Stardotter's thinking grunts were too quiet to be heard in the lobby menu.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's pain grunt when failing a healing Skill Check was too quiet to be heard.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's grunts of pain while injured or downed were too quiet compared to her breathing.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where audio for censored Mori animations continued playing after the animation ended when Kill Sequences was turned off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's footstep sounds played too frequently and were out of sync with his walking speed while charging his Toys.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the successful Skill Check sound played on every Skill Check after the first while performing One-Two-Three-Four.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where some bedroom surfaces on the Hartshorne Mall map played incorrect hit impact sounds when hit by a Killer attack.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the blind sound effect played twice when a Killer was stunned with Head On or Power Struggle after a Survivor used Best Gift Ever's Flashlight effect.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where some Music Store surfaces on the Hartshorne Mall map played incorrect hit impact sounds when hit by a Killer attack.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where some Shack surfaces on the Hartshorne Mall map played incorrect hit impact sounds when hit by a Killer attack.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where some Kidz Store surfaces on the Hartshorne Mall map played incorrect hit impact sounds when hit by a Killer attack.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a metal ducting ambience sound in the Big Store on the Hartshorne Mall map had clicks and pops at the start and end.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where sound effects were missing during The Terrifier's Finisher Mori on female Survivors.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the televisions in a small building along a Hartshorne Mall hallway had no ambience sound.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where sound effects were missing during The Terrifier's Short Mori.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a work light buzzing sound in the Under Renovation Store on the Hartshorne Mall map was coming from the wrong position.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Nurse's Mephisto outfit voice lines were missing in-game and in the menus.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sable Ward's grunts and voice lines were silent during Trials and in the lobby.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where five of Sienna Shaw's dialogue lines for healing other Survivors could not be triggered.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where sound effects were missing during all five of The Terrifier's Mini-Mori animations.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the weapon impact sound effect was missing when The Nurse grabbed a Survivor from a locker while wearing the Mephisto outfit.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where one green carpet in a Hartshorne Mall hallway did not play the correct surfaces sound.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Yui Kimura's footsteps used standard sounds instead of heel sounds while wearing a specific outfit.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors kept playing pain grunts after being Mini-Mori'd by The Terrifier.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a metallic sound played when The Terrifier's basic attacks hit certain obstacles.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a jumpscare sound could be heard across the entire Hartshorne Mall map.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a specific hooked scream from Sienna Shaw was sometimes cut off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where voice lines for The Dark Lord, The Ghoul, and The Trickster had an unintended reverb effect in the main menu.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Bots</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with Survivor Bots being unable to resume Snap Out of It after failing a Skill Check.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with Survivor Bots still trying to unhook a Survivor that is being sacrificed.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with Survivor Bots trying to cleanse totems when a player is already interacting with it.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Tentative fix for Survivor Bots not unhooking while walking into the hooked Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Tentative fix for Survivor Bots taking unnecessary detours when headed for an unhook.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Characters</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Animatronic stretches on the Yellow Rabbit outfit when using Killer power.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Oni's camera appears lower than intended after a successful Demon Strike on a Pallet, Breakable Wall or Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where 2B's skirt is lifting too high when being hooked.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Cenobite stays static during the lobby animation of The Chatterer legendary outfit.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Executioner could Cage a Survivor who was escaping through the Exit Gate, which could count the Survivor as Sacrificed.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Doctor's Gameplay Showcase showed the wrong delay value for Shock Therapy.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Onryo's Condemned HUD indicator stayed dim after a TV teleport near a Survivor with active stacks.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the achievement Sacrosanct remained locked if a Survivor taunted The Judgment and then got hit by the Killer Power before being sent to Exile.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the camera remained stuck next to a Survivor when using the Searcher's Pendant in Exile with a Flashlight equipped.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where \"Protection\" Score Events could be triggered by The Deathslinger by simply shooting a Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Hemorrhage and Mangled status effects were missing when The Artist was injuring a Survivor with a Dire Crow and the Thorny Nest Add-on equipped.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Krasue played The Trapper's grab animation when interrupting a Survivor in Head mode.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors slid forward at the beginning of The Trapper's Mori animation.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Slasher's husk was missing a walking animation when activating Omnipresent Evil.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Xenomorph's Killer Instinct would sometimes fail to trigger for certain Survivors.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Animatronic's aura reveal challenges progressed when Survivors looked through a Security Door when the Killer was nearby.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where smoke VFX and Entity Claws were missing when performing the Mori in Wolf Form as The Dark Lord with the Visible Kills option turned off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the tentacle from The Nemesis' Finisher Mori remained visible with Visible Kills turned off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors could be sent into Exile without interacting with The Judgment.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Twins' Finisher Mori animation played when performing a Mori with the Gore Customization: Visible Kills setting turned off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the camera was too far away from The Good Guy.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Cenobite's Lament Configuration briefly moved to a Survivor's hand after completing the interaction.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a Survivor's movement and facing rotation stayed locked in one direction after being pinned against another Survivor by The Slasher.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Environment/Maps</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Crotus Prenn Asylum where the Survivor clips through the doors of lockers.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where players could walk on lamps in the construction area.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where players could not use a vault in the atrium area.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where dark mist was missing in sections of the map.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where The Slasher using jump scare could not use a vault in the atrium area.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where The Nurse is able to blink out of the map.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Dead Dawg Salooon where a luggage clips inside a wagon.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in The Game where the players could dash off a hatch door and land on shelves.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Torment Creek where projectiles can be blocked by hay bales.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Trickster's Delusion where three generators spawn close to each other.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in the Survivor tutorial where two collisions were preventing the navigation of the player.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Yamaoka Estate where lockers were clipping into the ground.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where the device from the perk Bada Bada Boom was misaligned with the window.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where Victor could jump behind the counter of the pizza parlour where he would fall through the ground.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Shattered Square where players would get blocked by a cluster of assets.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Dead Dawg Saloon where The Houndmaster's hound wouldl get stuck on a luggage.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Pale Rose where the survivors would clip through the doors of the lockers.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where the Nurse could blink in the pile of chairs in the food court.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall the Houndmaster's Dog was not able to navigate properly in the Big Store.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Trickster's Delusion where a locker was left behind walls of the map area.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Gas Heaven involving two posters' textures.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in The Game where a staircase features railings with invisible collision zones that block projectiles.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Cenobite's Lament Configuration could appear misaligned on the floor throughout Hartshorne Mall.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Gameplay</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors sometimes could not start an unhook interaction.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Perks</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Appraisal let the same Chest be rummaged up to 4 times.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where using a Map while Dark Sense was active stacked the aura reading range bonuses.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Huntress Lullaby at 5 Tokens could rarely show a Skill Check that disappeared right away and still counted as failed.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Merciless Storm caused a Skill Check to fail automatically after the second Skill Check against The Doctor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Mettle of Man did not activate when its 3rd protection hit was taken while the Survivor had Endurance.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Stake Out spent a Token when a Token was gained during a basic Skill Check.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Solidarity gave 50/60/70% healing progress instead of 65/70/75%.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Will to Live failed to trigger when Killers were in the falling state.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Chemical Trap was unable to explode when placed on a allet at the same time it was being broken by certain Killer Powers.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Down to the Last prevented the hatch from being opened when reaching a 3rd token as the last Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Systems</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed various issues with friends removal on PS5.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a Survivor could appear in the Killer's position in the offline lobby after canceling 'Play While You Wait'.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed various text string issues.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue when spectating a Killer in Custom Match, some generic perks displayed with character specific tooltip text.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where sometimes, The Terrifier's Toys were shown in the incorrect order on the widget.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issues related to the Prestige level up animation when using the \"Hold\" accessibility input method to purchase nodes.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed and issue where previously unlocked cosmetics appeared in the Reward Alerts after completing a Quest.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Legion's badge was not granted when reaching lvl 100 Prestige Rewards.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed and issue, where while in the Store, the \"Play Mori\" button effect represented the equipped set instead of the selected set in the Bio section.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed misleading mouse prompts that were shown in the HUD while spectating a Trial with a controller.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Tally screen would show invalid profile icons and names.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where sometimes the disconnect icon in the Tally screen would not appear when a human player would disconnect.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Wiggle Skill Check bar started at the wrong position.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where secondary interactions caused the HUD prompt to remain displayed after it should have disappeared.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Misc</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors received the \"Killer Blind\" Score Event when another Survivor blinded the Killer after having at least blinded the Killer once.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the fog overlay VFX remained displayed after a Mori was performed on another Survivor while Visible Kills was set to off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Spear and Slash score event did not trigger when meeting the conditions.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Natural Blood color setting was always deactivated during tutorials.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the score events Sadistic Overload and Pain & Suffering could be earned when not damaging a Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Bright Blood Pools appeared red with the Natural Blood setting turned off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a spectator switching to a Killer during a censored Mori caused the camera to break.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Changes from PTB </b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>The Terrifier Balance & QoL Changes</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Horn Toy:</b> Increased the Horn's forward detection cylinder size by <b>10%</b>.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "<b>Acid Bottle Toy:</b> Increased Acid Pool duration from <b>1.0s</b> to <b>1.5 seconds</b>.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "<b>Acid Bottle Toy: </b>Increased time to charge up from <b>0.33s</b> to <b>0.5 seconds</b>.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "<b>Gun Toy:</b> Increased Killer movement speed while charging and holding the Gun from <b>0.8 m/s</b> to <b>1.0 m/s</b>.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased the <b>Torture Meter</b> duration on Survivors from <b>35s</b> to <b>40s</b>.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Downing a <b>Tortured Survivor</b> with a <b>Max Deadliness</b> Toy now inflicts the <b>Terrified</b> state.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Hooking a <b>Terrified Survivor</b> now grants the Killer <b>Flashlight Immunity</b> during the hook camera lock sequence.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The <b>Gun</b> now plays the correct hit confirmation sound when striking a Survivor at long range.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Survivors are now immune to flames for <b>8.0s</b> after escaping the Killer's grasp or being unhooked.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Added an extra Chase Music layer when chased by a Killer carrying a maxed-out Deadliness Toy.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Toys now correctly count as Special Attacks and work with Perks as intended.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>New Killer Perks</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Kill Spree</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "When all remaining Survivors have <b>2</b> Hook States and all Generators are completed, you can kill Survivors.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "While killing a Survivor, both Exit Gate Switches are blocked. Whenever you finish killing a Survivor, this ends after <b>12/16/20s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The 10s of exit switches blocking was too low, so we doubled the values for all tiers to give the Killer more time.</i>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Killer Perk Updates</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Dark Arrogance</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "You basic-vault Windows <b>15%</b> faster.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Your successful basic-attack cooldown is <b>13/14/15%</b> shorter.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Whenever you are blinded or Pallet-stunned the duration is <b>15%</b> longer. <i>(included missed basic-attacks on PTB)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The inclusion of missed basic-attacks as an added penalty was overall more punishing than it needed to be.</i>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>Characters - The Terrifier</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier and a Survivor would slide when The Terrifier was grabbing a Survivor about to recover from Deep Wound near an interactable.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where, as The Terrifier, entity blocking spikes disappeared briefly when a Survivor was Mori'd.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where taunting a downed Terrified Survivor with 2 hook states made The Terrifier unable to Mori that Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the perk See How They Run was unable to lose a Token when The Terrifier was using any Toys.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the perk Keep Them Waiting kept its Token when the Obsession took damage from The Terrifier's Toys.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Singularity was missing the ability to be Hindered after being stunned by The Terrifier's Funny Business perk during Overclocked.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors did not disappear at the end of The Terrifier's Mori.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Terrified Survivor aura remained visible after picking up the downed Survivor and letting them wiggle out.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Handgun projectile hit an invisible collision when fired through the interaction zone of certain interactable assets.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's maxed Terrified status VFX was missing from the Spectator point of view when downing a Terrified Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a shimmer VFX on The Terrifier's left hand remained visible when there were multiple Terrified Survivors.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Handgun projectile hit an invisible collision when fired above a dying Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Combo Score Events \"Swift Sequence\", \"Pain & Suffering\" and \"Sadistic Overload\" were sometimes missing.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where 6 Score Events triggered when The Terrifier was using 3 specific Toys on a hooked Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's \"Whip It Good\" Score Event was missing when downing a Survivor with the Flail.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's \"The Goggles Do Nothing!\" Score Event was missing when downing a Survivor with an Acid Bottle.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's \"Fwoooosh\" Score Event was missing when downing a Survivor with the Flamethrower.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's \"The Goggles Do Nothing!\" Score Event awarded 300 BP instead of 500.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Flamethrower's flames dissipated as soon as the action was completed when used on an occupied Locker.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the perk Kill Spree's external perk icon was missing when a Mori was performed after Survivors used the perk Shoulder the Burden.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier using the Flamethrower on downed Survivors incorrectly awarded the \"Playing With Fire\" Score Event.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Thornton Salt add-on Hemorrhage effect regressed progress faster than normal.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier afflicted Survivors protected by Endurance with Terrified when they were hit by a combo consuming the Endurance status.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors did not see The Terrifier's Handgun muzzle flash and bullet trail when The Terrifier did not hit a Survivor with the attack.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Characters - Sienna Shaw</b>"
+    },
+    {
+     "t": "li",
+     "html": "Adjustments made to Sienna Shaw's piercing, makeup, eyebrows, and sweater. The sweater is now more flared.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where held items counted as consumed when picking up any special item while Sienna Shaw's Best Gift Ever perk was equipped.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a Map's beam of light stayed permanently active when the Map was consumed by Sienna Shaw's Best Gift Ever perk.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors failed to get an item after rummaging a Chest that had been previously opened with a Key by a Survivor with Sienna Shaw's Best Gift Ever perk equipped.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's Shared Trauma perk's cooldown was active when another Survivor with the same perk took the protection hit.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where getting downed by a protection hit activated Sienna Shaw's Shared Trauma perk without triggering its effect.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Sienna Shaw's Best Gift Ever perk activated when using the Exultation perk.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Known Issues</b>"
+    },
+    {
+     "t": "li",
+     "html": "If a user who is friends on Discord but not on DbD attempts to join the lobby of a Discord friend, the join request in Discord becomes stuck on \"...\" and the user never joins the friend's lobby.",
+     "lvl": 0
+    }
+   ]
+  },
+  {
+   "id": "692025469726360068",
+   "version": "10.2.2b",
+   "title": "10.2.2b Backend Patch",
+   "date": "2026-11-09",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/692025469726360068",
+   "perk_ids": [],
+   "perk_updates": [],
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Towards the end of October, we released a small balance patch using our new Backend Tunables system, adjusting The Executioner and The Good Guy. After working through your feedback and watching both of them in action, we’d like to further refine those changes."
+    },
+    {
+     "t": "p",
+     "html": "First, let’s get a quick recap of what the Backend Tunables system even is. Put simply, it’s a system that allows us to put small balance changes in your hands quicker, without having to wait for full patch releases. Currently, the system lets us make adjustments to many of our Killers (we’re adding support for more over time) and basekit values. While add-ons and perks aren’t currently supported, this is something we have planned for the future."
+    },
+    {
+     "t": "p",
+     "html": "Now, what’s changing today?"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Executioner:</b>"
+    },
+    {
+     "t": "li",
+     "html": "Increased the delay between each segment of Punishment of the Damned to 0.015s <i>(was 0.001s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The previous reduction to 0.001s made it a little too efficient, especially when paired with the Iridescent Seal of Metatron add-on. This is a great example of why we intend to add add-on support to Backend Tunables, because sometimes, basekit changes will end up synergizing more than we expected.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Good Guy:</b>"
+    },
+    {
+     "t": "li",
+     "html": "Decreased the time to Scamper under Pallets (during Slice & Dice) to 0.8s <i>(was 1s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Some of you pointed out that Scamper under Pallets was not the same as Scamper on vaults. We've adjusted the duration to be the same for both.</i>"
+    },
+    {
+     "t": "p",
+     "html": "As a reminder, this update does not require a download of any new content, however players will need to restart their game for the changes to take effect."
+    }
+   ]
+  },
+  {
+   "id": "692024563197805374",
+   "version": "10.2.2a",
+   "title": "10.2.2a Backend Bugfix Patch",
+   "date": "2026-10-29",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/692024563197805374",
+   "perk_ids": [],
+   "perk_updates": [],
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Last week, we introduced the Backend Tunables system as a way to get small balance changes in your hands quicker without having to wait for patch releases. We mentioned having changes planned for a number of Killers and today, we're putting this system to use with some adjustment to The Executioner and The Good Guy."
+    },
+    {
+     "t": "p",
+     "html": "<b>The Executioner</b>:"
+    },
+    {
+     "t": "li",
+     "html": "Decreased the time to activate Rites of Judgment to 0.8s <i>(was 1s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased the time to cancel Rites of Judgment to 1.2s <i>(was 1s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased the maximum charges for Rites of Judgment to 8 <i>(was 10)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased the Rites of Judgment recharge rate to 0.5 charges/s <i>(was 0.25 c/s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased Punishment of the Damned's initial spawn delay to 0.25s <i>(was 0.267s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased the delay between each segment of Punishment of the Damned to 0.001s <i>(was 0.033s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased each segment's lifetime to 0.3s <i>(was 0.18s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Punishment of the Damned's maximum range to 16m <i>(was 10m)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Overall, our goal is to make The Executioner feel snappier when using his power, while also giving him more range to help promote those awesome plays.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Good Guy</b>:"
+    },
+    {
+     "t": "li",
+     "html": "Decreased Hidey-Ho mode's cooldown to 10s <i>(was 12s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased the time to vault during Slice & Dice to 0.8s<i> (was 1s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased the maximum Slice & Dice time to 2s <i>(was 1.8s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: We felt that The Good Guy could use a little bit of a boost to his lethality while in power, so we've made some adjustments to put him in a better place for the long term.</i>"
+    },
+    {
+     "t": "p",
+     "html": "As a reminder, this update does not require a download of any new content, however players will need to restart their game for the changes to take effect."
+    }
+   ]
+  },
+  {
+   "id": "711164227423837205",
+   "version": "10.3.0",
+   "title": "10.3.0 | Terrifier PTB Patch Notes",
+   "date": "2026-10-28",
+   "ptb": true,
+   "url": "https://store.steampowered.com/news/app/381210/view/711164227423837205",
+   "perk_ids": [
+    "Laughingstock",
+    "Kill_Spree",
+    "Funny_Business",
+    "Valkyries_Rage",
+    "Best_Gift_Ever",
+    "Dark_Sense",
+    "Calm_Spirit",
+    "Slippery_Meat",
+    "K36P03",
+    "K41P01",
+    "Whispers",
+    "Shared_Trauma"
+   ],
+   "perk_updates": [
+    "Laughingstock",
+    "Kill_Spree",
+    "Funny_Business",
+    "Valkyries_Rage",
+    "Shared_Trauma",
+    "Best_Gift_Ever",
+    "Dark_Sense",
+    "Calm_Spirit",
+    "Slippery_Meat",
+    "K36P03",
+    "K41P01",
+    "Whispers"
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "html": "<b>Content</b>"
+    },
+    {
+     "t": "h2",
+     "html": "<b>New Killer: The Terrifier</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>Power: Bag of Toys</b> Hold the <i>Ability button</i> to open your <b>Bag of Toys</b> and select one of two random <b>Toys</b>. The <b>Bag of Toys</b> enters a cooldown state and cannot be opened again until it expires. <b>Special Items: Toys</b> <b>Toys</b> damage healthy Survivors and inflict injured Survivors with a <b>Torture</b> effect. Hold the <i>Power button</i> to ready a <b>Toy</b> and tap the <i>Attack button</i> to use it. Each <b>Toy</b> is single-use. <b>Acid Bottle</b>: Throw <b>Acid Bottles</b> at Survivors or create <b>Acid Puddles</b>. Causes the <b>Torture</b> effect. <b>Flail</b>: Perform a sweeping attack that can strike over certain obstacles. Causes the<b> Torture</b> effect. <b>Handgun</b>: Fire a bullet. Causes the<b> Torture</b> effect. <b>Flamethrower</b>: Shoot a stream of fire that can inflame Pallets, Windows, and Generators. Causes the<b> Torture</b> effect. <b>Bike Horn</b>: Reveal Survivors with <b>Killer Instinct</b> and apply <b>Oblivious</b> for <b>X seconds</b>. Reset the timer on any active <b>Torture</b> effects. Use a Toy to inflict a Torture effect on an injured Survivor. Then, use a different Toy on the Survivor to down them and inflict Terrified. <b>Special Action: Taunt</b> Press the <i>Ability button</i> to <b>Taunt</b>. Taunting a <b>Terrified</b> Survivor who is hooked or downed grants 1 point of <b>Deadliness</b> to all <b>Toys</b>. This removes the Survivor's <b>Terrified</b> status effect. <b>Deadliness</b> When a <b>Toy</b> applies the <b>Torture</b> status effect, it gains one point of <b>Deadliness</b>. Upon reaching maximum <b>Deadliness</b>, the <b>Toy</b> can down injured Survivors. When the <b>Bike Horn</b> reaches maximum <b>Deadliness</b> it will interrupt any Survivors repairing a Generator or healing, and instantly regress their progress."
+    },
+    {
+     "t": "h2",
+     "html": "<b>New Killer Perks:</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Laughingstock</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Survivors within <b>12m</b> of a completed Generator:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Gain <b>Exhausted</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Gain <b>Oblivious</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "When they leave this range, the effect lingers for <b>3/4/5s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You see the Auras of completed Generators.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Kill Spree</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "When all remaining Survivors have 2 Hook States and all Generators are completed, you can kill Survivors.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "While killing a Survivor,<b> </b>both Exit Gate Switches are blocked. Whenever you finish killing a Survivor, this ends after <b>6/8/10s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Funny Business</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Whenever you damage a Generator, you gain <b>10%</b> <b>Haste </b>for <b>10s </b>and one of the following occurs at random:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You retain your <b>10%</b> <b>Haste </b>for <b>5s </b>longer.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "You get stunned for <b>2s.</b>",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "The affected Generator is blocked for <b>30s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Confetti! But nothing happens.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Cooldown: <b>60/50/40s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "The same effect cannot happen twice in a row.",
+     "lvl": 1
+    },
+    {
+     "t": "h2",
+     "html": "<b>New Survivor: Sienna Shaw</b>"
+    },
+    {
+     "t": "h2",
+     "html": "New Survivor Perks:"
+    },
+    {
+     "t": "li",
+     "html": "<b>Valkyrie's Rage</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "After being chased for <b>40/35/30s</b>, the next time you pallet-stun the Killer, they are stunned for <b>75%</b> longer.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Shared Trauma:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Whenever you take a protection hit, all Survivors within <b>12m</b> recover from <b>Exhausted </b>while running for <b>30/35/40s</b>.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Within <b>32m</b>, you see the Auras of <b>Exhausted </b>Survivors.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Best Gift Ever</b>:",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "At the start of the trial, you earn <b>4/5/6</b> Tokens.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed (by the Entity). Then, based on the item type:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Flashlight - whenever you stun the Killer, they are also blinded for <b>2s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Fog Vial - whenever you fast-vault, for <b>5s</b>, your scratch marks disappear <b>50%</b> faster.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Key - you gain <b>+1</b> rummage on each chest.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Map - Auras you see for a duration last <b>+1s</b>.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Medkit - while healing another Survivor, you also gain healing progress at <b>25%</b> speed.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Toolbox - you see the Auras of the <b>3 </b>Generators closest to each other.",
+     "lvl": 2
+    },
+    {
+     "t": "h2",
+     "html": "<b>New Map: Hartshorne Mall</b>"
+    },
+    {
+     "t": "li",
+     "html": "Introducing the The Subdivisions realm with the Hartshorne Mall, a new environment loaded with lore where players can experience a new environment in Dead by Daylight. \"Dwight was no older than five when he lost his parents in the Hartshorne Mall. A place that was once a magical escape twisted into something more horrifying. He ducked behind a door marked 'Employees Only', and found himself somewhere completely different: somewhere quiet, but no less disturbing. Something called out to him. He followed the call... and woke up at home, his parents pleading him to tell where he went. He did not answer. He could not remember.\"",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Features</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Gore Customization</b>"
+    },
+    {
+     "t": "p",
+     "html": "You can now customize the gore settings under the Gameplay tab in the Settings menu."
+    },
+    {
+     "t": "p",
+     "html": "<b>Death Sequences</b> can be toggled to reduce their goriness."
+    },
+    {
+     "t": "p",
+     "html": "<b>Natural Blood Color</b> can be toggled to a neutral green tone."
+    },
+    {
+     "t": "p",
+     "html": "<b>Regional Streamer Mode</b>, in addition to toggling the above, will anonymize all player information."
+    },
+    {
+     "t": "h3",
+     "html": "<b>Mori System Update</b>"
+    },
+    {
+     "t": "p",
+     "html": "We have defined three distinct Mori categories to provide better activation constraints and also allow more flexibility in their artistic direction. These categories are:"
+    },
+    {
+     "t": "li",
+     "html": "Finisher mori",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Power mori",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Memento Mori offering and Perk mori",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "Starting with The Terrifier, all upcoming Killers will adhere to this Mori system update."
+    },
+    {
+     "t": "li",
+     "html": "<b>NOTE:</b> Not all Killers have or will have a Power mori, but rather that any Moris they do have will fall into these categories.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "Each mori type is superseded by the one above it, as long as the trigger conditions are all met, meaning only a single \"Kill\" interaction prompt is available at one time."
+    },
+    {
+     "t": "p",
+     "html": "Activating all moris will use a standardized keybinding of the Killer's Attack input."
+    },
+    {
+     "t": "p",
+     "html": "This system update will roll out to previously released Killers over time."
+    },
+    {
+     "t": "h3",
+     "html": "<b>Redeem code popup</b>"
+    },
+    {
+     "t": "li",
+     "html": "Prevent players from spamming the redeem button for a promo code that might already be expired",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Tally Screen:</b>"
+    },
+    {
+     "t": "li",
+     "html": "Improvements to the widgets in the player list",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Content Updates</b>"
+    },
+    {
+     "t": "p",
+     "html": "With the 10.2.0 patch, we released a lot of perk updates. We're doing a few improvements to some of them. Additionally, we were conservative with some of the numbers and after reviewing, we felt they could be buffed further."
+    },
+    {
+     "t": "h3",
+     "html": "<b>Survivor Perk Updates</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Dark Sense</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "When the trial starts, and after a Generator is completed, you earn <b>1</b> Token, up to <b>5</b>. <i>(NEW)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "When the Killer gets within 20m of you, spend <b>1</b> Token. Then, for the next 13/14/15s:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You see the Aura of Pallets and Windows within 32m",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "You see the Auras of other Survivors.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "You see the Killer's Aura.",
+     "lvl": 2
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Dark Sense was updated as a generic alternative to reveal pallets and windows within a radius. In 10.2.0, it activated upon generator completion, meaning if it didn't get a chance to trigger, players would lose value. With this PTB, we are adding a token system to allow players to have more chances to activate the perk.</i>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Calm Spirit</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "You do not scare Crows or scream.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "You bless and cleanse Totems, and unlock Chests silently, and <b>23/24/25</b>% faster. <i>(was 8/9/10%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "<b>Slippery Meat</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Other Survivors unhook you <b>65/70/75</b>% faster. <i>(was 90/95/100%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Whenever you are unhooked, you gain <b>7</b>% more Haste. <i>(was 5%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Slippery Meat had the possibility to eliminate risk for the Survivor unhooking you. With this PTB, we are shifting some of its strength from the Unhook Speed to the Haste bonus after being Unhooked.</i>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Killer Perk Updates</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Dark Arrogance</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "You basic-vault Windows <b>15</b>% faster. <i>(was 25%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Your successful basic-attack cooldown is <b>13/14/15</b>% shorter. <i>(was all forms of basic-attack recovery and 10%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Whenever you are blinded, Pallet-stunned, or miss a basic-attack the duration is <b>15</b>% longer. <i>(was only blind/stun and 25%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Dark Arrogance regained its successful basic-attack cooldown in 10.2.2, but we felt it could be buffed a little further. To offset this, we're reducing the vault speed bonus while also decreasing the penalty to blinds, pallet stuns, and we're adding missed attack cooldowns to the penalties.</i>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Ravenous</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The first time you hook each Survivor, you earn 1 Token. For each token:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Gain 4% Haste while carrying Survivors.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Hook Survivors 4% faster.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "When you have 4 Tokens, all Survivors:",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Scream.",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "Gain Exposed for <b>60/65/70</b>s. <i>(was 80/85/90s)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: Once upon a time, Vigil drastically decreased a lot of Status Effects, including Exposed. In a post-Vigil world, we felt the Exposed duration was a little too long.</i>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Whispers</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "While within 28/26/24m of a Survivor, you randomly hear whispers.",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "While outside of 28/26/24m of a Survivor, you gain <b>7</b>% Haste. <i>(was 5%)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "h2",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>Bot Improvements</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with Survivor Bots trying to cleanse totems when a Player is already interacting with it.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Tentative fix for Survivor Bots not unhooking while walking into the hooked Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Characters</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the aura of completed generators became visible after controlling Victor (The Twins) during the End Game Collapse.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Judgment was able to block a Survivor from escaping past the 32m range.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the camera was too far away from The Good Guy.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where injured Survivors hit by The Slasher's spike would not always get correctly pinned to nearby surfaces.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Environment/Maps</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Raccoon City Police Station where a Killer can block a hook and prevent a Survivor from unhooking.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Pale Rose where a Survivor could not interact with one side of a generator in the corner of the map.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Grim Pantry where collisions were missing under the stairs of the small structure.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Temple of Purgation where the Nurse could not blink through some walls in the underground section.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Disturbed Ward where Survivors are clipping through the doors of lockers.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Perks</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Perk Lay Waste had the Generator regression speed increase applied before other Generator regression Perks were triggered.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Perk Merciless Storm caused a Skill Check to automatically fail after the second Skill Check when playing against The Doctor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where there was an inconsistency in the activation of Hex: The Third Seal.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the perk Chemical Trap was unable to explode when placed on a pallet at the same time it was being broken by certain Killer Powers.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Wiggle Skill Check Bar was starting at an incorrect position.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Onryo Condemned HUD indicator remained dim after a TV teleportation near a Survivor with active stacks.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a Bloodweb Error would frequently occur when selecting the Loadout Tab while the Bloodweb was progressing.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Known Issues</b>"
+    },
+    {
+     "t": "li",
+     "html": "Best Gift Ever - Deathslinger gets blinded when his chain breaks if the Survivor has the Flashlight \"buff\"",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The vignette of Blood when failing a Skill check on a hook is red instead of green when the Natural Blood Color Setting is turned off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The Singularity's biopod splashes white when being created or destroyed with Natural Blood color options set to Off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The blood from Moris remains red with the blood color Gore adjustment setting active for some killers when the Natural Blood Setting is turned Off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "The Terrifier mori tracker does not change state when a power mori is used.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Opening match details shows incorrect information.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Additional polish on The Terrifier Moris animations and VFX is ongoing.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Terrifier Power description does not specify that Horn Oblivious and Deadliness Score only trigger when multiple Survivors are detected.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Applying Terrified to a Survivor affected by Endurance displays the Terrified VFX while they remain Injured.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Terrifier's camera shakes temporally after interrupting a survivor from vaulting.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Misaligned animation during the Survivors Pick Up interaction.",
+     "lvl": 0
+    }
+   ]
+  },
+  {
+   "id": "716793092553837356",
+   "version": "10.2.2",
+   "title": "10.2.2 | Bugfix Patch",
+   "date": "2026-10-20",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/716793092553837356",
+   "perk_ids": [
+    "K36P03"
+   ],
+   "perk_updates": [
+    "K36P03"
+   ],
+   "blocks": [
+    {
+     "t": "h2",
+     "html": "<b>Content</b>"
+    },
+    {
+     "t": "h3",
+     "html": "Killer Perk Updates"
+    },
+    {
+     "t": "p",
+     "html": "<b>Dark Arrogance</b>"
+    },
+    {
+     "t": "li",
+     "html": "You basic-vault Windows 15/20/25% faster.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Your basic-attack cooldown is <b>10%</b> shorter. <i>(was only missed, and 15/20/25%)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Whenever you are blinded or Pallet-stunned, the duration is 25% longer.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The team has heard the feedback that the PTB to Live change for Dark Arrogance was an overcorrection. The basic-attack cooldown will apply to all outcomes (missed, obstructed, successful), at a smaller reduction percentage. We will continue monitoring to see if further adjustments are needed in a future update.</i>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Lights Out: Stranger Things Edition</b>"
+    },
+    {
+     "t": "p",
+     "html": "Event will run from November 5th - November 12th. Check out the available quests for rewards!"
+    },
+    {
+     "t": "h2",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Audio</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the flesh hit sound effect was missing for Survivors when successfully hit by a basic attack from several Killers, including The Nemesis, The Cenobite, The Onryo, and The Dark Lord.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Dark Lord's lullaby could still be heard while in Bat form during a Lights Out event Trial.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the intestinal whip sound effect was missing when The Krasue opened Portals or used the teleport interaction while in Head form during the Haunted by Daylight 2026 event.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the locker grab stinger played when grabbing a Survivor who was vaulting a window or pallet for certain Killers, including The Singularity, The Good Guy, The Unknown, The Houndmaster, The Krasue, The Slasher, and The Judgment.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Characters</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Mikaela's hands are clipping in the dress of the '' outfit.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where when screaming, A2's hair appears bent.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where there could be a gap between The Houndmaster's dog Snug and the survivor being grabbed.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Environment/Maps</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue on Nostromo Wreckage where the projectiles were blocked by invisible collision around the meeting table.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue on Pale Rose where the players can't interact with one side of a generator.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue on Treatment Theatre where the door frame is off set.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue on Badham Preschool where bushes didn't have collision.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the game could crash during map generation under rare conditions.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Matchmaking button queue timer would start prematurely and continue after queueing has stopped.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Misc</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the game could crash during loading on some platforms.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Haunted by Daylight</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Void Haunts could pass through breakable walls.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Lights Out</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue causing The Dark Lord's lullaby to be heard while in Bat form.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue causing Uncommon/Common items to be found in chests.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue causing Lantern VFX to linger when exiting/entering a Locker in quick succession.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an animation issue causing Survivors to clip through Generators when placing Lanterns.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where only 10 Chests would spawn on Treatment Theatre.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors would incorrectly hold the Lantern when injured.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivors' lantern position is held the wrong way while opening the exit gate.",
+     "lvl": 0
+    }
+   ]
+  },
+  {
+   "id": "716792458916138263",
+   "version": "10.2.1",
+   "title": "10.2.1 | Bugfix Patch",
+   "date": "2026-10-14",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/716792458916138263",
+   "perk_ids": [],
+   "perk_updates": [],
+   "blocks": [
+    {
+     "t": "h2",
+     "html": "<b>Features</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Surrender and End Trial</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>Surrender Option</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Survivor Condition - When there are no other human survivors, and at least one bot, the remaining player gets the option to <b>Surrender. </b><i>(was Abandon)</i>",
+     "lvl": 1
+    },
+    {
+     "t": "li",
+     "html": "Survivor is considered <b>Surrendered</b>",
+     "lvl": 2
+    },
+    {
+     "t": "li",
+     "html": "<b>End Trial Option</b>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Killer Condition - When all remaining Survivors are bots the Killer gains the option to <b>End Trial.</b> <i>(Removed the \"in the Dying State condition\")</i>",
+     "lvl": 1
+    },
+    {
+     "t": "h2",
+     "html": "<b>Content</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Killer Updates</b>"
+    },
+    {
+     "t": "li",
+     "html": "Killer Powers with a stack count (e.g. Trickster, Huntress) now show \"0\" on the Killer Power HUD element when the stack is depleted (was showing a looping arrow icon).",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Made adjustments to The Mastermind's Virulent Bound to improve redirection.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>Audio</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where standard basic-attack grunts plays while The Judgment is in the Zealous state from the Survivor's POV.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where there is a missing part of the Xenomorph Tunnel Exit SFX.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where both Tricksters VOs does not trigger when facing the advertisements",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Bots</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where bots would navigate to the map center coordinates when the Exit Gates were powered.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Characters</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the face on the leg of The Judgment stretch during the Mori Animation.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Dark Lord's face will distort while picking up a survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Ghost Face could be revealed without seeing most of the Killer Model.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Mastermind's Velocity went to a full stop at the end of a Dash for 1 or 2 frames.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Skull Merchant was unable to place a Drone on the lower floor in the Hideout.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Xenomorph was getting affected by the Flame Turret while being on an elevated surface above the Flame Turret.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Demogorgon's and the Xenomorph's models could be seen while they were using their Killer Power to travel to a different floor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Demogorgon would become invisible when teleporting to a Portal with a Survivor on top when the player was lagging.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Knight's Guards would get stuck in pallets dropped during the Hunt",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Judgment's 3 specific item interactions prevented Survivors from screaming while taunting the Killer.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Judgment's survivor bot would become invisible for the rest of the Trial when the survivor player lost connection when being sent to Exile.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where attacking locks The First in place after being stunned while charging a Vine Attack",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Environment/Maps</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Wreckers' Yard where a placeholder tile spawned",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Disturbed Ward where survivors could not be picked up next to park benches",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Family Residence where the power of the Executioner, Punishment of the Damned, would not travel up the stairs around the porch",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Autohaven Wreckers Yard where the power of killers that can dash forward would slide against a groups of blockers",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Disturbed Ward where the traps of The Trapper are hidden under debris",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in The Thompson House where the killer can't pick up the survivor between blockers",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a section of the reachable Navmesh was disconnected on the main building of the Coal Tower.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Perks</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Potential Energy perk could stop adding tokens when skill checks appeared.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the display of Hook States was inconsistent when Shoulder the Burden was used.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Hag's perk Hex: The Third Seal activated inconsistently.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Decisive Strike failed to trigger when Killers were in the falling state",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue that caused The Trickster to lose 4 Tokens instead of 2 when injuring the Obsession with Showstopper when using Save the Best for Last (Keep them Waiting) perk",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where the header of the Killer Power section in Match Details was cut off.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where T.G Journal Extract #1 did not show up as a Quest completion reward while inside a Trial.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where the Premium Rift Pass popup would show incomplete information.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where some search terms would not return perks, items, or add-ons containing those search terms.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where some Status Effects would not appear on Survivor Portraits.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where the loading icon would stay on screen in the Lobby.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed issue where the Obsession VFX disappears from the Survivor Portrait when using a Perk that swaps the Obsession.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a ban reason did not have a corresponding text message.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the search box of the Add-ons inventory did not return results based on description text",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<b>Misc</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue which could cause a crash when playing in a trial with Wraith",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Fog Vial animation was missing when survivors used the Fog Vial.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where latency might cause Killers to be stuck with a 3rd person view",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where completing the Main Generator and escaping not did not trigger achievements in several maps",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Event</b>"
+    },
+    {
+     "t": "li",
+     "html": "<b>The Haunted By Daylight event has started on Tuesday, October 13th, at 11:00am Eastern.</b>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "The Void Tile from previous years is no longer accessible, however Void Portals and Void Haunts are present in all trials. Portals teleport to each other, and Void Haunts roam freely, hunting down Survivors to Hinder them."
+    },
+    {
+     "t": "li",
+     "html": "Void Portals are paired up and always go back and forth to each other when used.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Players can open Void Rifts to create new pairs of Void Portals that remain open for the rest of the trial",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Roaming Haunts slowly traverse the map, seeking out Survivors.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "Killers and Survivors can collect Void Energy through various means in the trial, and spend it on Event Abilities."
+    },
+    {
+     "t": "li",
+     "html": "Players no longer need to craft in the Void to gain Event Abilities. They can use Void Energy as soon as they have gathered enough to use an Ability.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Survivors can use Void Portals to gather lots of Void Energy at once, but risk the Killer being able to teleport directly to that Portal and jumpscare them.",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "Survivors start with Void Crystals, allowing them to drop Smoke Bombs or place the crystal on the Generator to repair it remotely. Killers can launch Void Haunts, and use Empowered Breaks to kick faster."
+    },
+    {
+     "t": "p",
+     "html": "See the in-game Gameplay Details for more information."
+    }
+   ]
+  },
   {
    "id": "716791824502491334",
    "version": "10.2.0",
@@ -5321,6 +8529,12 @@
     "TacticianBlastMine_Calamari"
    ],
    "perk_updates": [
+    "Celestial_Witness",
+    "Hex_Under_Your_Thumb",
+    "Lay_Waste",
+    "Fruits_of_Your_Labor",
+    "Salvations_Cry",
+    "Boon_Steadfast",
     "NurseCalling",
     "K27P02",
     "Coulrophobia",
@@ -6477,6 +9691,12 @@
     "TacticianBlastMine_Calamari"
    ],
    "perk_updates": [
+    "Celestial_Witness",
+    "Hex_Under_Your_Thumb",
+    "Lay_Waste",
+    "Fruits_of_Your_Labor",
+    "Salvations_Cry",
+    "Boon_Steadfast",
     "NurseCalling",
     "K27P02",
     "Coulrophobia",
@@ -7562,8 +10782,12 @@
    "date": "2026-07-21",
    "ptb": false,
    "url": "https://store.steampowered.com/news/app/381210/view/713407148452742831",
-   "perk_ids": [],
-   "perk_updates": [],
+   "perk_ids": [
+    "Cross_Examination"
+   ],
+   "perk_updates": [
+    "Cross_Examination"
+   ],
    "blocks": [
     {
      "t": "h2",

@@ -14,7 +14,7 @@
 
 **⚙️ 언어 설정** — 설정에서 ① **표시 언어**(한국어/English, 카드에 보여줄 언어 · 검색과 무관)와 ② **검색 범위**(동일 언어 검색 / 다국어 검색)를 고를 수 있습니다. *다국어 검색*은 한국어·영어 어느 쪽으로 입력해도 매칭되며, 세 검색 모드 모두에 적용됩니다.
 
-데이터 출처: 영어 설명·아이콘 [deadbydaylight.wiki.gg](https://deadbydaylight.wiki.gg/wiki/Perks) · 한글 설명은 위키 원문을 자체 번역 · 사용률 [nightlight.gg](https://nightlight.gg/perks) · 살인마 **145개** + 생존자 **176개** = **321개** 전부
+데이터 출처: 영어 설명·아이콘 [deadbydaylight.wiki.gg](https://deadbydaylight.wiki.gg/wiki/Perks) · 한글 설명은 위키 원문을 자체 번역 · 사용률 [nightlight.gg](https://nightlight.gg/perks) · 살인마 **148개** + 생존자 **179개** = **327개** 전부
 
 ---
 
@@ -65,7 +65,7 @@
   ```bash
   python download_model.py   # 1회: 모델(ONNX)+라이브러리를 models/, vendor/ 에 저장 (~155MB)
   ```
-- **AI 정밀 검색**은 가장 똑똑합니다. 선택한 진영의 퍽(살인마 145 / 생존자 176)을 통째로 LLM에 넣고(진영별로 프롬프트 캐싱되어 저렴), `confidence %`와 **매칭 근거**까지 보여줍니다.
+- **AI 정밀 검색**은 가장 똑똑합니다. 선택한 진영의 퍽(살인마 148 / 생존자 179)을 통째로 LLM에 넣고(진영별로 프롬프트 캐싱되어 저렴), `confidence %`와 **매칭 근거**까지 보여줍니다.
 
 ### AI 정밀 검색 모드 설정 (API 키)
 
@@ -117,7 +117,7 @@
 
 ## 데이터 갱신 (새 퍽 추가 시)
 
-**현재 데이터 기준(2026-10-06): 정식 10.1.2a / 10.2.0 PTB + PTB→정식 개발자 업데이트(10/5).** PTB 변경 퍽 57개는 영어·한국어 예정 설명으로 따로 보관합니다(빌려온 시간은 정식에서 되돌려져 제외). 정식 출시일은 미정이며, 현재 효과와 예정 효과를 섞지 않습니다. [반영 내용과 공식 출처](docs/data-update-2026-10-06.md) · [이전 기록](docs/data-update-2026-09-21.md)
+**현재 데이터 기준은 2026-12-02 확인한 정식 10.3.1입니다.** 테리파이어·시에나 쇼의 신규 퍽 6종과 기존 퍽 7종의 밸런스 변경을 반영했습니다. [10.3.0 공식 노트](https://store.steampowered.com/news/app/381210/view/692027037309730972) · [10.3.1 공식 노트](https://store.steampowered.com/news/app/381210/view/692027103749606278)
 
 전체 데이터를 갱신할 때는 패치노트를 먼저 수집한 뒤 위키 데이터를 갱신합니다:
 
@@ -204,8 +204,8 @@ python update_killers_from_wiki.py --no-icons      # 기존 아이콘은 유지,
 python update_killers_from_wiki.py "The_Trapper"    # 특정 살인마만 (개발/검증용)
 ```
 
-같은 위키에서 살인마별 **개요·파워·애드온**의 영어 원문·아이콘을 받아 `killers.json`(44명) ·
-`addons.json`(880개)과 `icons/killer_portrait/`·`icons/power/`·`icons/addon/` 를 갱신합니다.
+같은 위키에서 살인마별 **개요·파워·애드온**의 영어 원문·아이콘을 받아 `killers.json`(45명) ·
+`addons.json`(900개)과 `icons/killer_portrait/`·`icons/power/`·`icons/addon/` 를 갱신합니다.
 퍽과 동일하게 **영어(`*_en`)와 아이콘만** 위키에서 받고, 한글 필드는 손으로 번역해 채우며
 재실행 시 id 로 보존됩니다. 설계 근거는 [`docs/killers_addons_design.md`](docs/killers_addons_design.md) 참고.
 
@@ -230,9 +230,9 @@ python build_embeddings.py multi      # 특정 프로파일만
 ```
 
 '의미 기반 AI' 모드가 쓰는 **코퍼스 벡터를 미리 구워** `embeddings/` 에 둡니다 —
-`index.json`(메타·퍽 id 순서·패시지 해시)과 프로파일별 `*.bin`(float32, 321×384, 약 482KB).
+`index.json`(메타·퍽 id 순서·패시지 해시)과 프로파일별 `*.bin`(float32, 327×384, 약 491KiB).
 퍽 데이터가 그대로면 임베딩 결과도 항상 같으므로, 앱은 이 파일을 읽기만 하고 브라우저에서
-321개를 다시 임베딩하지 않습니다. 모델(~113MB)은 **질의 한 줄을 임베딩할 때만** 필요해서
+327개를 다시 임베딩하지 않습니다. 모델(~113MB)은 **질의 한 줄을 임베딩할 때만** 필요해서
 모드 진입 시에는 기다리지 않고 배경에서 로드됩니다.
 
 프로파일은 검색 범위·표시 언어 조합 3종입니다 — `multi`(한+영, 기본) · `same-ko` · `same-en`.
@@ -280,7 +280,7 @@ python -m PyInstaller --noconfirm --clean dbd.spec
 | `paths.py` | 실행 경로 해석 — 번들 자산(읽기) vs 사용자 데이터(`%APPDATA%`, 쓰기) 분리 |
 | `secrets_store.py` | API 키 저장소 — Windows DPAPI 암호화 (ctypes, 의존성 없음) |
 | `perks.json` | 퍽 데이터 (서버가 `GET /perks` 로 프런트에 제공 · 빌드가 사용, 자동 생성 · `role` 포함) |
-| `icons/` | 퍽 아이콘 321개 — `icons/killer/` 145 + `icons/survivor/` 176 (진영별 폴더, 오프라인용) |
+| `icons/` | 퍽 아이콘 327개 — `icons/killer/` 148 + `icons/survivor/` 179 (진영별 폴더, 오프라인용) |
 | `killers.json` / `addons.json` | 살인마(43) · 애드온(860) 데이터 — `update_killers_from_wiki.py` 로 생성 · 서버가 `/killers`·`/addons` 로 제공 |
 | `patchnotes.json` | 패치노트(Steam 공식 공지 15개) — `update_patchnotes_from_steam.py` 로 생성 · 서버가 `/patchnotes` 로 제공 |
 | `update_en_from_wiki.py` | 퍽 영어 설명·아이콘 갱신 (deadbydaylight.wiki.gg) |

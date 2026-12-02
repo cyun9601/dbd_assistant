@@ -135,23 +135,32 @@ class UpdatedDatasetTests(unittest.TestCase):
         self.assertNotIn('Great', tinh['desc_text_en'])
         self.assertNotIn('대성공', tinh['desc_text'])
         self.assertIn('150/175/200', tinh['desc_text'])
-        arrogance = by_id['K36P03']               # 공격 회복은 빗나간/막힌 공격만
-        self.assertIn('missed and obstructed basic-attack recovery', arrogance['desc_text_en'])
-        self.assertIn('빗나가거나 막힌 기본 공격', arrogance['desc_text'])
         windows = by_id['WindowsOfOpportunity']   # 위키 오타(40/35/30 seconds) → 24미터
         self.assertIn('within 24 metres', windows['desc_text_en'])
         self.assertNotIn('Pallets', windows['desc_text_en'])
         self.assertIn('24미터', windows['desc_text'])
 
-    def test_live_corrections_cover_every_perk_that_differs_from_the_ptb(self):
-        live_url = next(p for p in self.notes['patches'] if p['version'] == '10.2.0' and not p['ptb'])['url']
-        corrections = [c for c in read('data_corrections.json') if c['dataset'] == 'perks' and c['reviewed'] == '2026-10-07']
-        self.assertEqual({c['id'] for c in corrections}, {
-            'Bitter_Murmur', 'Dark_Sense', 'S46P01', 'S30P02', 'K40P01', 'Hex_Thrill_Of_The_Hunt', 'InTheDark',
-            'K32P03', 'Premonition', 'S49P01', 'StakeOut', 'BorrowedTime',
-            'K36P03', 'S45P03', 'This_Is_Not_Happening', 'WindowsOfOpportunity'})
-        for c in corrections:
-            self.assertEqual((c['field'], c['source_url']), ('desc_html_en', live_url), c['id'])
+    def test_terrifier_perks_and_december_hotfix(self):
+        chapter = next(p for p in self.notes['patches'] if p['version'] == '10.3.0' and not p['ptb'])
+        hotfix = next(p for p in self.notes['patches'] if p['version'] == '10.3.1' and not p['ptb'])
+        new = {p['id'] for p in self.perks if p['owner_en'] in ('The Terrifier', 'Sienna Shaw')}
+        self.assertEqual(len(new), 6)
+        self.assertEqual(set(chapter['perk_updates']), new | {
+            'Dark_Sense', 'Calm_Spirit', 'Slippery_Meat', 'K36P03', 'Monstrous_Shrine', 'K41P01', 'Whispers'})
+        self.assertEqual(hotfix['perk_updates'], ['Best_Gift_Ever'])
+        idx = steam.perk_index()
+        for note in (chapter, hotfix, next(p for p in self.notes['patches'] if p['version'] == '10.2.2')):
+            self.assertEqual(steam.perks_changed(note['blocks'], idx), note['perk_updates'])
+        for pid, ko, en in [
+            ('Best_Gift_Ever', '판자로 살인마를 기절', 'Pallet-stunning'),
+            ('Kill_Spree', '12/16/20', '12/16/20'),
+            ('Dark_Sense', '최대 5개', '5 Tokens'),
+            ('K36P03', '기본 공격을 적중', 'successful basic-attack'),
+            ('Monstrous_Shrine', '20/25/30초', '20/25/30 seconds'),
+        ]:
+            self.assertIn(ko, self.by_id[pid]['desc_text'])
+            self.assertIn(en, self.by_id[pid]['desc_text_en'])
+        self.assertEqual(set(read('tags.json')['perks']), set(self.by_id))
 
     def test_live_changes_are_ignored_once_the_patch_is_released(self):
         self.assertEqual(wiki.live_changes('10.2.0', 'BorrowedTime', released={'10.2.0'}), (None, None))
@@ -162,7 +171,7 @@ class UpdatedDatasetTests(unittest.TestCase):
 
     def test_ids_icons_and_relationships_remain_valid(self):
         killers, addons = read('killers.json'), read('addons.json')
-        self.assertEqual((len(self.perks), len(killers), len(addons)), (321, 44, 880))
+        self.assertEqual((len(self.perks), len(killers), len(addons)), (327, 45, 900))
         for data in (self.perks, killers, addons):
             self.assertEqual(len(data), len({p['id'] for p in data}))
             for p in data:

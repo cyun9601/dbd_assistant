@@ -82,6 +82,19 @@
   "The Pig": "피그",
   "The Clown": "클라운",
   "The Oni": "오니",
-  "The Blight": "블라이트"
+  "The Blight": "블라이트",
+  "The Terrifier": "테리파이어"
+ },
+ "terrifier_power": {
+  "Bag of Toys": "장난감 주머니",
+  "Deadliness": "살상력",
+  "Torture": "고문",
+  "Terrified": "공포",
+  "Taunt": "도발",
+  "Acid Bottle": "산성 병",
+  "Bike Horn": "자전거 경음기",
+  "Flail": "철퇴",
+  "Handgun": "권총",
+  "Flamethrower": "화염방사기"
  }
 }
