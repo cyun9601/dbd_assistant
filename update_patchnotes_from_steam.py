@@ -24,7 +24,7 @@ import urllib.request
 APPID = 381210
 BASE = "https://store.steampowered.com"
 EVENTS = (f"{BASE}/events/ajaxgetpartnereventspageable/"
-          f"?clan_accountid=0&appid={APPID}&offset=0&count=%d&l=english")
+          f"?clan_accountid=0&appid={APPID}&offset=%d&count=%d&l=english")
 NEWS_URL = BASE + "/news/app/%d/view/%s" % (APPID, "%s")
 UA = {"User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")}
@@ -32,7 +32,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # 패치노트로 볼 글 — "10.1.0 | PTB Patch Notes", "10.0.1", "9.6.2 | Bugfix Patch" 등
 VERSION_RE = re.compile(r'\b(\d+\.\d+\.\d+[a-z]?)\b', re.I)
-NOTE_TITLE_RE = re.compile(r'^\s*\d+\.\d+\.\d+|patch notes|bugfix patch|^live balance update\b', re.I)
+NOTE_TITLE_RE = re.compile(
+    r'^\s*(?:updates? |patch |hotfix |ptb update |dead by daylight patch )?\d+\.\d+\.\d+'
+    r'|patch notes|bug ?fix patch|^live balance update\b|hotfix \d+\.\d+\.\d+', re.I)
+PTB_RE = re.compile(r'\b(?:PTB|(?:public|player) test build)\b', re.I)
 
 # Steam의 날짜형 공지는 위키의 패치 번호로 연결한다. 미등록 공지도 제목으로 표시된다.
 BALANCE_VERSIONS = {
@@ -53,20 +56,76 @@ def fetch(url, retries=3):
     raise last
 
 
+def fetch_events(count):
+    """Steam은 요청당 최대 20개를 반환한다. 이전 페이지와 중복되면 한 번만 반영한다."""
+    offset, seen = 0, set()
+    while offset < count:
+        size = min(20, count - offset)
+        events = json.loads(fetch(EVENTS % (offset, size))).get("events") or []
+        fresh = [e for e in events if e['gid'] not in seen]
+        if not fresh:
+            break
+        yield from fresh
+        seen.update(e['gid'] for e in fresh)
+        if len(events) < size:
+            break
+        offset += len(events)
+
+
 # ───────────────────────── BBCode → 블록 ─────────────────────────
 def _inline(s):
     """인라인 서식만 남긴다 — 굵게/기울임/링크. 나머지 태그는 버린다."""
+    def link(m):
+        url = m[1].strip().strip('"').strip()
+        if url.startswith(('steamcommunity.com/', 'store.steampowered.com/')):
+            url = 'https://' + url
+        if not re.match(r'https?://', url, re.I):
+            return m[2]
+        return (f'<a href="{htmllib.escape(url, quote=True)}" '
+                f'target="_blank" rel="noopener">{m[2]}</a>')
+
+    s = s.replace('<', '&lt;').replace('>', '&gt;')
     s = re.sub(r'\[/?(?:b|strong)\]', lambda m: '</b>' if m.group(0)[1] == '/' else '<b>', s)
     s = re.sub(r'\[/?(?:i|em)\]', lambda m: '</i>' if m.group(0)[1] == '/' else '<i>', s)
-    s = re.sub(r'\[url=([^\]]+)\](.*?)\[/url\]',
-               lambda m: f'<a href="{htmllib.escape(m.group(1), quote=True)}" '
-                         f'target="_blank" rel="noopener">{m.group(2)}</a>', s, flags=re.S)
+    s = re.sub(r'\[url=([^\]]+)\](.*?)\[/url\]', link, s, flags=re.S)
     s = re.sub(r'\[img[^\]]*\].*?\[/img\]', '', s, flags=re.S)   # 이미지는 오프라인 불가
     s = re.sub(r'\[/?[a-zA-Z][^\]]*\]', '', s)                   # 남은 BBCode 제거
     # 원문에 비줄바꿈 공백(\xa0)이 섞여 있다 — 퍽 데이터(clean_html)와 같게 보통 공백으로
     s = s.replace('\r', ' ').replace('\n', ' ').replace('\xa0', ' ')
     s = re.sub(r'\s{2,}', ' ', s)
-    return s.strip()
+    return s.strip() if re.sub('<[^>]+>', '', s).strip() else ''
+
+
+def legacy_blocks(body):
+    """예전 Steam 공지는 문단 태그와 불릿 닫기 태그가 없는 줄 단위 BBCode다."""
+    body = re.sub(r'\[img[^\]]*\].*?\[/img\]', '', body, flags=re.S | re.I)
+    body = re.sub(r'\[/?(?:p|br)\]', '\n', body, flags=re.I)
+    parts = re.split(r'(\[/?(?:h[123]|list|\*)\]|\r?\n)', body, flags=re.I)
+    blocks = []
+    depth, tag = 0, 'p'
+    for part in parts:
+        token = part.lower()
+        if token == '[list]':
+            depth += 1
+        elif token == '[/list]':
+            depth = max(0, depth - 1)
+            tag = 'p'
+        elif token == '[*]':
+            tag = 'li'
+        elif token in ('[h1]', '[h2]', '[h3]'):
+            tag = 'h3' if token == '[h3]' else 'h2'
+        elif token in ('[/h1]', '[/h2]', '[/h3]', '[/*]'):
+            tag = 'p'
+        else:
+            text = _inline(part)
+            if not text:
+                continue
+            block = {"t": tag, "html": text}
+            if tag == 'li':
+                block["lvl"] = max(0, depth - 1)
+                tag = 'p'
+            blocks.append(block)
+    return blocks
 
 
 def to_blocks(body):
@@ -77,6 +136,8 @@ def to_blocks(body):
     깊이를 들여쓰기(lvl)로 쓴다. 블록은 닫힐 때 만들어지므로(= 자식이 먼저
     닫힘) 마지막에 원문 위치 순으로 정렬해 순서를 되돌린다.
     """
+    if '[p]' not in body.lower() or ('[*]' in body and '[/*]' not in body):
+        return legacy_blocks(body)
     blocks, depth, pos, stack = [], 0, 0, []
     token = re.compile(r'\[(/?)(h1|h2|h3|p|list|\*)\]', re.I)
     while True:
@@ -187,8 +248,7 @@ def main():
     if '--count' in sys.argv:
         count = int(sys.argv[sys.argv.index('--count') + 1])
     sys.stderr.write(f"Fetching Steam announcements (count={count})...\n")
-    data = json.loads(fetch(EVENTS % count))
-    events = data.get('events') or []
+    events = fetch_events(count)
     idx = perk_index()
 
     path = os.path.join(HERE, "patchnotes.json")
@@ -200,7 +260,7 @@ def main():
     patches = []
     for e in events:
         title = (e.get('event_name') or '').strip()
-        if not NOTE_TITLE_RE.search(title):
+        if not NOTE_TITLE_RE.search(title) or re.search(r'Survey|Release by Timezones', title, re.I):
             continue
         body = (e.get('announcement_body') or {}).get('body') or ''
         if not body:
@@ -209,18 +269,27 @@ def main():
         ver = VERSION_RE.search(title)
         date = datetime.datetime.fromtimestamp(e['rtime32_start_time'], datetime.timezone.utc).date().isoformat()
         blocks = to_blocks(body)
+        if not blocks:
+            continue
+        prev = previous.get(gid, {})
+        translations = {b['html']: b['ko'] for b in prev.get('blocks', []) if b.get('ko')}
+        for block in blocks:
+            if block['html'] in translations:
+                block['ko'] = translations[block['html']]
         changed = perks_changed(blocks, idx)
         patches.append({
             "id": gid,
             "version": ver.group(1) if ver else BALANCE_VERSIONS.get(gid, ""),
             "title": title,
             "date": date,
-            "ptb": bool(re.search(r'\bPTB\b', title, re.I)),
+            "ptb": bool(PTB_RE.search(title)),
             "url": NEWS_URL % gid,
             "perk_ids": list(dict.fromkeys(perks_mentioned(body, idx) + changed)),
             "perk_updates": changed,
             "blocks": blocks,
         })
+        if prev.get('title') == title and prev.get('title_ko'):
+            patches[-1]['title_ko'] = prev['title_ko']
         sys.stderr.write(f"  {date}  {title[:48]:50} blocks={len(blocks):4} "
                          f"perks={len(patches[-1]['perk_ids']):3} "
                          f"changed={len(patches[-1]['perk_updates'])}\n")
@@ -233,7 +302,7 @@ def main():
         "source": "Steam 공식 공지 (Dead by Daylight)",
         "source_url": f"{BASE}/news/app/{APPID}",
         "fetched": datetime.date.today().isoformat(),
-        "note": "본문은 공식 원문(영어) 그대로입니다 — Steam 에 한국어판 공지가 없습니다.",
+        "note": "한국어는 비공식 번역입니다. 원문 보기에서 Steam 영어 공지를 확인할 수 있습니다.",
         "patches": patches,
     }
     with open(path, "w", encoding='utf-8') as f:

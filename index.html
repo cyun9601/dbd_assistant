@@ -95,7 +95,7 @@
   }
   .mode-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
   /* 섹션 탭 (🔍 퍽 검색 / 📕 살인마 도감) */
-  .sections { display: flex; gap: 8px; align-items: center; margin-top: 10px; }
+  .sections { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
   .section-btn {
     background: var(--panel2); border: 1px solid var(--line); color: var(--muted);
     padding: 8px 18px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 700;
@@ -250,14 +250,6 @@
   .kd-back { margin-bottom: 14px; }
   /* ── 📜 패치노트 ── */
   .pn-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
-  .pn-pick { background: var(--panel2); border: 1px solid var(--line); color: var(--muted);
-    border-radius: 999px; padding: 5px 12px; font-size: 12.5px; cursor: pointer;
-    font-family: inherit; white-space: nowrap; }
-  .pn-pick:hover { color: var(--text); border-color: var(--accent2); }
-  .pn-pick.active { background: var(--accent2); border-color: var(--accent2); color: #fff; }
-  .pn-pick .pn-d { opacity: .7; margin-left: 5px; font-size: 11.5px; }
-  .pn-pick .pn-ptb { color: #e8a33d; font-weight: 700; margin-left: 5px; font-size: 11px; }
-  .pn-pick.active .pn-ptb { color: #ffe6bf; }
   .pn-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
   .pn-title { font-size: 21px; font-weight: 800; letter-spacing: .3px; }
   .pn-date { color: var(--muted); font-size: 13px; }
@@ -282,6 +274,48 @@
   .pn-li.lv1 { margin-left: 18px; }
   .pn-li.lv2 { margin-left: 36px; }
   .pn-li.lv3 { margin-left: 54px; }
+  .pn-body { overflow-wrap: anywhere; word-break: keep-all; }
+  .pn-body a, .map-hint a { color: var(--link); }
+  .pn-head .btn { margin-left: auto; }
+  .pn-bar input, .pn-bar select, .map-tools input, .map-tools select {
+    min-width: 0; border: 1px solid var(--line); background: var(--panel); color: var(--text);
+    padding: 9px 12px; border-radius: 8px; font-size: 14px;
+  }
+  .pn-bar input { width: 148px; }
+  .pn-bar select, .map-tools input { flex: 1; }
+  .map-head, .map-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .map-head h2 { margin: 0; font-size: 21px; }
+  .map-head button { margin-left: auto; }
+  .map-tools { margin: 16px 0 10px; }
+  .map-hint { color: var(--muted); font-size: 13px; line-height: 1.7; margin: 6px 0; }
+  .map-warning { color: var(--accent2); }
+  .map-table { width: 100%; border-spacing: 0; color: var(--desc); font-size: 14px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .map-table th, .map-table td { padding: 12px 14px; text-align: right; font-variant-numeric: tabular-nums; }
+  .map-table thead { background: var(--panel2); color: var(--muted); font-size: 13px; }
+  .map-table tbody td { border-top: 1px solid var(--line); }
+  .map-table tbody tr:hover { background: var(--panel2); }
+  .map-table :is(th,td):first-child { text-align: left; }
+  .map-table strong { color: var(--text); }
+  .map-table small { display: block; color: var(--muted); margin-top: 4px; font-size: 12px; }
+  .map-table .map-warning { color: var(--accent2); }
+  .map-meter { display: flex; align-items: center; gap: 10px; justify-content: flex-end; }
+  .map-meter strong { width: 62px; color: var(--owner-surv); }
+  .map-track { background: var(--line); border-radius: 4px; width: 115px; overflow: hidden; }
+  .map-track span { display: block; height: 7px; background: var(--surv); border-radius: inherit; }
+  @media (max-width: 680px) {
+    .sections { gap: 3px; }
+    .sections .gear-btn { padding: 6px; }
+    .section-btn { font-size: 12px; padding: 8px 5px; }
+    .map-track { display: none; }
+    .map-table th, .map-table td { padding: 10px 6px; font-size: 13px; }
+    .map-table th { white-space: nowrap; }
+    .pn-head { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 5px; }
+    .pn-title { font-size: 18px; }
+    .pn-head .btn { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+    .map-tools input, .pn-bar input { flex: 1 0 100%; }
+    .pn-bar select { width: 100%; }
+  }
   .kd-head { display: flex; gap: 16px; align-items: center; margin-bottom: 8px; }
   .kd-head img { width: 112px; height: 112px; flex: 0 0 112px; object-fit: contain;
     filter: drop-shadow(0 3px 6px var(--shadow)); }
@@ -413,6 +447,7 @@
     <div class="sections" id="sections">
       <button class="section-btn active" data-section="perks">🔍 퍽 검색</button>
       <button class="section-btn" data-section="killers">📕 살인마 도감</button>
+      <button class="section-btn" data-section="maps">🗺️ 맵 통계</button>
       <button class="section-btn" data-section="patch">📜 패치노트</button>
       <button class="gear-btn theme-toggle" id="themeBtn" title="화면 테마 전환 (라이트 / 다크)" aria-pressed="false"></button>
       <button class="gear-btn" id="settingsBtn" title="설정 (표시 언어 · 검색 범위 · API 키)">⚙️</button>
@@ -504,11 +539,12 @@
   </div>
 </div>
 <footer>
-  데이터 출처: 영어·아이콘 deadbydaylight.wiki.gg · 한글 자체 번역 · 사용률 nightlight.gg · 로컬에서 동작 <span id="appVersion"></span>
+  영어·아이콘 deadbydaylight.wiki.gg · 사용률·맵 통계 NightLight · 패치노트 Steam · 한국어 비공식 번역 <span id="appVersion"></span>
 </footer>
 
 <script src="synonyms.js"></script>
 <script src="search.js"></script>
+<script src="map_stats.js"></script>
 <script>
 const { rankKeyword, highlightMatches, expandedQueryTerms } = window.DBDSearch;
 
@@ -535,7 +571,7 @@ let USAGE = {};               // 서버 실시간 사용률 {퍽id: pct} (없으
 let usageMeta = null;         // 사용률 메타(집계 기간·출처)
 
 // ---- 살인마 도감 ----
-let section = "perks";        // "perks"(퍽 검색) | "killers"(살인마 도감) | "patch"(패치노트)
+let section = "perks";        // perks | killers | maps | patch
 let KILLERS = [];             // /killers 로 로드 (killers.json)
 let ADDON_BY_ID = {};         // /addons 로 로드 후 id→애드온 인덱스
 let killersLoaded = false;    // 최초 진입 시 1회 로드
@@ -546,6 +582,7 @@ let PATCHNOTES = { patches: [] };  // /patchnotes 로 로드 (patchnotes.json)
 let patchLoaded = false;           // 최초 진입 시 1회 로드
 let patchView = null;              // 보고 있는 패치 id (null=최신)
 let patchPerk = null;              // 퍽 칩으로 펼쳐 둔 퍽 id
+let patchOriginal = false;
 
 // 표시 언어(보여주기 전용) · 검색 범위(매칭에 넣을 언어). 둘은 독립적이다.
 let dispLang = (localStorage.getItem("dbd-lang") === "en") ? "en" : "ko";       // "ko" | "en"
@@ -980,6 +1017,7 @@ results.addEventListener("click", (e) => {
 
 // 현재 상태에 맞는 화면을 다시 그린다 (역할 변경·초기 로드 등에서 사용)
 function refresh() {
+  if (section !== "perks") return;
   if (tagListView) renderTagList();
   else if (allView) renderAllPerks();
   else if (tagFilter.size) renderTagFilter();
@@ -1155,6 +1193,7 @@ function cardHtml(perk, { badge = "", reason = "", desc } = {}) {
 }
 
 function render(list, q) {
+  if (section !== "perks") return;
   if (!q.trim()) {
     countEl.textContent = "";
     const tip = mode === "llm" ? `퍽 효과를 적고 Enter — LLM이 ${ROLE_WORD[role]} 퍽 전체와 대조해 찾아줍니다.` :
@@ -1231,6 +1270,7 @@ function tiebreakByUsage(list, scoreOf) {
 }
 
 async function runSearch() {
+  if (section !== "perks") return;
   const q = $("#q").value;
   if (mode === "keyword") {
     render(tiebreakByUsage(rankKeyword(q, perksForRole(), SYN, searchFields), (x) => x.score), q);
@@ -1259,6 +1299,7 @@ async function runLLM(q) {
       body: JSON.stringify({ query: q, model, role, lang: dispLang, scope: searchScope }),
     });
     const data = await res.json();
+    if (section !== "perks") return;
     if (!res.ok) {
       if (data.code === "no_key") {
         statusEl.textContent = "";
@@ -1280,6 +1321,7 @@ async function runLLM(q) {
     statusEl.textContent = `${ALLOWED_MODEL_NAMES[data.model] || data.model} 응답 완료 (입력 ${(u.input||0)+(u.cache_read||0)+(u.cache_write||0)}토큰${cached}, 출력 ${u.output||0}토큰)`;
     render(list, q);
   } catch (e) {
+    if (section !== "perks") return;
     statusEl.textContent = "서버에 연결할 수 없습니다. run.bat 으로 실행했는지 확인하세요. (file:// 로 열면 이 모드는 동작하지 않습니다)";
     results.innerHTML = `<div class="empty">로컬 서버가 필요합니다. run.bat 으로 실행하세요.</div>`;
   }
@@ -1787,12 +1829,55 @@ function renderKillerDetail(id) {
 }
 
 // ==== 📜 패치노트 (Steam 공식 공지 · update_patchnotes_from_steam.py 로 구움) ====
+const mapPanel = createMapPanel(results, countEl, esc);
+
 async function loadPatchNotes() {
   try {
     const d = await (await fetch("/patchnotes")).json();
     PATCHNOTES = (d && Array.isArray(d.patches)) ? d : { patches: [] };
   } catch { PATCHNOTES = { patches: [] }; }   // 서버 없음(file://) — 안내만
   patchLoaded = true;
+}
+
+function patchOptions(query, selected) {
+  const words = query.trim().toLowerCase().split(/\s+/);
+  return PATCHNOTES.patches.filter(p => {
+    const label = [p.version, p.date, p.title, p.title_ko, p.ptb ? "PTB 테스트 서버" : "정식"].join(" ").toLowerCase();
+    return words.every(word => label.includes(word));
+  }).map(p => `<option value="${esc(p.id)}"${p.id === selected ? " selected" : ""}>` +
+      `${esc(p.date)} · ${esc(p.title_ko || p.title)}</option>`).join("");
+}
+
+function showPatch(id) {
+  if (!id) return;
+  patchView = id;
+  patchPerk = null;
+  patchOriginal = false;
+  renderPatchNotes();
+  window.scrollTo({top: 0});
+}
+
+function patchBlock(b) {
+  const cls = b.t === "li" ? "li lv" + Math.min(3, b.lvl || 0) : b.t;
+  // 예전 공지는 강조 태그가 다음 줄에서 닫히기도 하므로 블록마다 서식을 격리한다.
+  const template = document.createElement("template");
+  template.innerHTML = b.html;
+  const url = template.content.textContent.trim();
+  if (!template.content.querySelector("a") && /^https?:\/\/[^\s]+$/i.test(url)) {
+    return `<div class="pn-${cls}"><a href="${esc(url)}" target="_blank" rel="noopener">${patchOriginal ? esc(url) : "관련 공식 안내 ↗"}</a></div>`;
+  }
+  let text = template.innerHTML;
+  if (!patchOriginal && b.ko) {
+    text = esc(b.ko);
+    if (/^<b>.*<\/b>$/.test(b.html)) text = "<b>" + text + "</b>";
+    if (/^<i>.*<\/i>$/.test(b.html)) text = "<i>" + text + "</i>";
+    for (const link of template.content.querySelectorAll("a[href]")) {
+      if (/^https?:$/.test(link.protocol)) {
+        text += ` <a href="${esc(link.href)}" target="_blank" rel="noopener">관련 링크 ↗</a>`;
+      }
+    }
+  }
+  return `<div class="pn-${cls}">${text}</div>`;
 }
 
 function renderPatchNotes() {
@@ -1807,13 +1892,13 @@ function renderPatchNotes() {
   const cur = list.find((p) => p.id === patchView) || list[0];
   patchView = cur.id;
   const live = list.find((p) => !p.ptb && !/preview/i.test(p.title));
-  const ptb = list.find((p) => p.ptb && !list.some((q) => !q.ptb && !/preview/i.test(q.title) && q.version === p.version));
+  // 과거 공지에는 대응하는 정식 노트가 빠진 PTB가 있다.
+  const ptb = list.find(p => p.ptb && (!live || p.version.localeCompare(live.version, "en", {numeric:true}) > 0));
   countEl.textContent = `📜 패치 ${list.length}개` +
     (live ? ` · 정식 ${live.version}` : "") + (ptb ? ` · PTB ${ptb.version}` : "");
 
-  const picks = list.map((p) => `<button class="pn-pick${p.id === cur.id ? " active" : ""}" data-patch="${esc(p.id)}">` +
-    `${esc(p.version || p.title)}${p.ptb ? `<span class="pn-ptb">PTB</span>` : ""}` +
-    `<span class="pn-d">${esc(p.date)}</span></button>`).join("");
+  const pos = list.indexOf(cur);
+  const translated = cur.title_ko && cur.blocks.every(b => b.ko);
 
   // 이 패치가 언급한 퍽 — 우리 데이터에 있는 것만, 한글 이름으로. 누르면 카드를 펼친다.
   const mentioned = (cur.perk_ids || []).map((id) => PERKS.find((x) => x.id === id)).filter(Boolean);
@@ -1825,39 +1910,61 @@ function renderPatchNotes() {
   const openCard = patchPerk && mentioned.some((p) => p.id === patchPerk)
     ? cardHtml(mentioned.find((p) => p.id === patchPerk)) : "";
 
-  const body = (cur.blocks || []).map((b) => {
-    if (b.t === "h2") return `<div class="pn-h2">${b.html}</div>`;
-    if (b.t === "h3") return `<div class="pn-h3">${b.html}</div>`;
-    if (b.t === "li") return `<div class="pn-li lv${Math.min(3, b.lvl || 0)}">${b.html}</div>`;
-    return `<div class="pn-p">${b.html}</div>`;
-  }).join("");
-
-  results.innerHTML = `<div class="pn-bar">${picks}</div>
-    <div class="pn-head"><span class="pn-title">${esc(cur.title)}</span>
-      <span class="pn-date">${esc(cur.date)}${cur.ptb ? " · 테스트 서버(PTB)" : ""}</span></div>
-    <div class="pn-src">${esc(PATCHNOTES.source || "Steam 공식 공지")} · 수집 ${esc(PATCHNOTES.fetched || "")} · 원문(영어) 그대로 ·
-      <a href="${esc(cur.url)}" target="_blank" rel="noopener">Steam 에서 보기 ↗</a></div>
-    ${perkChips}${openCard}${body}`;
+  const label = patchOriginal ? "영어 원문" : translated ? "한국어 비공식 번역 · 기계 번역 포함" : "미번역 부분은 영어로 표시됩니다";
+  results.innerHTML = `<div class="pn-bar">
+      <input id="pnSearch" type="search" placeholder="버전·날짜·제목" aria-label="패치노트 검색">
+      <select id="pnSelect" aria-label="패치 선택">${patchOptions("", cur.id)}</select>
+      <button class="btn" id="pnOlder" ${pos === list.length-1 ? "disabled" : ""}>이전</button>
+      <button class="btn" id="pnNewer" ${pos === 0 ? "disabled" : ""}>다음</button>
+    </div>
+    <div class="pn-head"><span class="pn-title">${esc(patchOriginal ? cur.title : cur.title_ko || cur.title)}</span>
+      <span class="pn-date">${esc(cur.date)}${cur.ptb ? " · 테스트 서버" : ""}</span>
+      <button class="btn" id="pnToggle" aria-pressed="${patchOriginal}">${patchOriginal ? "한국어 보기" : "원문 보기"}</button></div>
+    <div class="pn-src">${label} · <a href="${esc(cur.url)}" target="_blank" rel="noopener">Steam 공식 공지 ↗</a></div>
+    ${perkChips}${openCard}<div class="pn-body" lang="${patchOriginal ? 'en' : 'ko'}">${cur.blocks.map(patchBlock).join("")}</div>`;
+  const select = $("#pnSelect");
+  $("#pnSearch").oninput = e => {
+    const options = patchOptions(e.target.value, cur.id);
+    select.innerHTML = e.target.value.trim()
+      ? `<option value="" selected>${options ? "검색 결과 선택 · Enter로 첫 결과 열기" : "검색 결과 없음"}</option>` + options
+      : options;
+    if (e.target.value.trim()) select.selectedIndex = 0;
+  };
+  $("#pnSearch").onkeydown = e => {
+    if (e.key === "Enter" && e.target.value.trim()) showPatch(select.options[1]?.value);
+  };
+  select.onchange = () => showPatch(select.value);
+  $("#pnOlder").onclick = () => showPatch(list[pos+1]?.id);
+  $("#pnNewer").onclick = () => showPatch(list[pos-1]?.id);
+  $("#pnToggle").onclick = () => {
+    patchOriginal = !patchOriginal;
+    renderPatchNotes();
+    $("#pnToggle").focus({preventScroll: true});
+  };
 }
 
 // 섹션 전환 (퍽 검색 ↔ 살인마 도감 ↔ 패치노트)
 async function setSection(s) {
   if (section === s) return;
+  if (section === "maps") mapPanel.close();
   section = s;
+  window.scrollTo({top: 0});
   document.querySelectorAll(".section-btn").forEach((b) => b.classList.toggle("active", b.dataset.section === s));
   const perkMode = s === "perks";
   $("#perkControls").style.display = perkMode ? "" : "none";
   $("#examples").style.display = perkMode ? "" : "none";
   $("#perkcount").style.display = perkMode ? "" : "none";
   if (perkMode) { refresh(); return; }
+  if (s === "maps") { mapPanel.open(); return; }
   if (s === "patch") {
+    patchOriginal = false;
     if (!patchLoaded) { results.innerHTML = `<div class="empty">불러오는 중…</div>`; await loadPatchNotes(); }
-    renderPatchNotes();
+    if (section === s) renderPatchNotes();
     return;
   }
   killerView = null;
   if (!killersLoaded) { results.innerHTML = `<div class="empty">불러오는 중…</div>`; await loadKillers(); }
-  renderKillers();
+  if (section === s) renderKillers();
 }
 
 document.querySelectorAll(".section-btn").forEach((b) => { b.onclick = () => setSection(b.dataset.section); });
@@ -1871,8 +1978,6 @@ results.addEventListener("click", (e) => {
 
 // 패치노트 클릭 (패치 고르기 / 퍽 칩 → 그 자리에서 카드 펼치기·접기)
 results.addEventListener("click", (e) => {
-  const pick = e.target.closest(".pn-pick");
-  if (pick) { patchView = pick.dataset.patch; patchPerk = null; renderPatchNotes(); window.scrollTo({ top: 0 }); return; }
   const chip = e.target.closest(".pn-perk");
   if (chip) { patchPerk = (patchPerk === chip.dataset.pnperk) ? null : chip.dataset.pnperk; renderPatchNotes(); }
 });
@@ -1888,9 +1993,8 @@ loadPerks().then(() => {
   // 퍽 사용률(nightlight) 로드 — 도착하면 뱃지/정렬에 반영 (nightlight 오프라인이면 구운 값 사용)
   loadUsage();
 });
-// 살인마 도감·패치노트 데이터도 백그라운드로 미리 받아 둔다 (섹션 전환 시 즉시 표시)
+// 용량이 큰 패치노트는 처음 탭을 열 때만 요청한다.
 loadKillers();
-loadPatchNotes();
 
 // ---- 업데이트 확인 (GitHub Releases) ----
 // 서버가 시작 시 GitHub 최신 릴리스를 받아 두면, 여기서 읽어 새 버전이면 배너를 띄운다.

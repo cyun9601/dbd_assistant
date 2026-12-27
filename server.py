@@ -79,6 +79,26 @@ ADDONS = _load_bundle_json("addons.json")
 # 패치노트 (update_patchnotes_from_steam.py 로 생성). 프런트가 /patchnotes 로 읽는다.
 # 다른 데이터는 list 지만 이건 메타(출처·수집일)까지 담은 dict 라 없을 때 기본값도 dict.
 PATCHNOTES = _load_bundle_json("patchnotes.json") or {"patches": []}
+MAP_NAMES = _load_bundle_json("map_names.json") or {}
+_map_stats = _load_bundle_json("map_stats.json") or {"maps": []}
+_maps_lock = threading.Lock()
+
+
+def get_map_stats(cached=False):
+    """화면을 열 때 저장본을 먼저 표시하고, 실패하면 마지막 정상 응답을 유지한다."""
+    global _map_stats
+    stale = cached
+    if not cached:
+        with _maps_lock:
+            try:
+                _map_stats = nightlight.fetch_map_stats()
+            except (OSError, ValueError, TypeError, KeyError):
+                stale = True
+    stats = _map_stats
+    return {**stats, "stale": stale, "maps": [
+        {**row, **MAP_NAMES.get(str(row["id"]), {"name": f"맵 #{row['id']}"})}
+        for row in stats["maps"]
+    ]}
 
 ROLE_WORD = {"killer": "살인마", "survivor": "생존자"}
 DEFAULT_ROLE = "killer"
@@ -664,6 +684,9 @@ class Handler(SimpleHTTPRequestHandler):
             return
         if path == "/usage":
             self._send_json(200, get_usage())
+            return
+        if path == "/maps":
+            self._send_json(200, get_map_stats(cached=self.path == "/maps?cached=1"))
             return
         if path == "/perks":
             self._send_json(200, PERKS)

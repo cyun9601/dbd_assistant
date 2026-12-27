@@ -1,0 +1,290 @@
+{
+ "maps": [
+  {
+   "id": 68,
+   "matches": 653,
+   "kill_rate": 56.01,
+   "survival": 43.99
+  },
+  {
+   "id": 33,
+   "matches": 264,
+   "kill_rate": 50.38,
+   "survival": 49.62
+  },
+  {
+   "id": 24,
+   "matches": 254,
+   "kill_rate": 47.34,
+   "survival": 52.66
+  },
+  {
+   "id": 43,
+   "matches": 252,
+   "kill_rate": 48.21,
+   "survival": 51.79
+  },
+  {
+   "id": 34,
+   "matches": 251,
+   "kill_rate": 49.7,
+   "survival": 50.3
+  },
+  {
+   "id": 21,
+   "matches": 245,
+   "kill_rate": 52.55,
+   "survival": 47.45
+  },
+  {
+   "id": 35,
+   "matches": 242,
+   "kill_rate": 50.21,
+   "survival": 49.79
+  },
+  {
+   "id": 29,
+   "matches": 239,
+   "kill_rate": 50.21,
+   "survival": 49.79
+  },
+  {
+   "id": 42,
+   "matches": 226,
+   "kill_rate": 53.98,
+   "survival": 46.02
+  },
+  {
+   "id": 67,
+   "matches": 221,
+   "kill_rate": 50.34,
+   "survival": 49.66
+  },
+  {
+   "id": 37,
+   "matches": 188,
+   "kill_rate": 46.28,
+   "survival": 53.72
+  },
+  {
+   "id": 64,
+   "matches": 187,
+   "kill_rate": 55.75,
+   "survival": 44.25
+  },
+  {
+   "id": 40,
+   "matches": 179,
+   "kill_rate": 51.54,
+   "survival": 48.46
+  },
+  {
+   "id": 60,
+   "matches": 180,
+   "kill_rate": 48.61,
+   "survival": 51.39
+  },
+  {
+   "id": 17,
+   "matches": 175,
+   "kill_rate": 46.86,
+   "survival": 53.14
+  },
+  {
+   "id": 58,
+   "matches": 171,
+   "kill_rate": 52.63,
+   "survival": 47.37
+  },
+  {
+   "id": 20,
+   "matches": 169,
+   "kill_rate": 52.37,
+   "survival": 47.63
+  },
+  {
+   "id": 39,
+   "matches": 169,
+   "kill_rate": 52.51,
+   "survival": 47.49
+  },
+  {
+   "id": 55,
+   "matches": 167,
+   "kill_rate": 55.84,
+   "survival": 44.16
+  },
+  {
+   "id": 19,
+   "matches": 166,
+   "kill_rate": 48.95,
+   "survival": 51.05
+  },
+  {
+   "id": 41,
+   "matches": 164,
+   "kill_rate": 46.65,
+   "survival": 53.35
+  },
+  {
+   "id": 23,
+   "matches": 162,
+   "kill_rate": 49.23,
+   "survival": 50.77
+  },
+  {
+   "id": 16,
+   "matches": 161,
+   "kill_rate": 50.93,
+   "survival": 49.07
+  },
+  {
+   "id": 63,
+   "matches": 158,
+   "kill_rate": 54.43,
+   "survival": 45.57
+  },
+  {
+   "id": 22,
+   "matches": 145,
+   "kill_rate": 56.72,
+   "survival": 43.28
+  },
+  {
+   "id": 62,
+   "matches": 143,
+   "kill_rate": 51.57,
+   "survival": 48.43
+  },
+  {
+   "id": 13,
+   "matches": 123,
+   "kill_rate": 48.37,
+   "survival": 51.63
+  },
+  {
+   "id": 38,
+   "matches": 120,
+   "kill_rate": 46.67,
+   "survival": 53.33
+  },
+  {
+   "id": 52,
+   "matches": 118,
+   "kill_rate": 45.34,
+   "survival": 54.66
+  },
+  {
+   "id": 8,
+   "matches": 103,
+   "kill_rate": 41.02,
+   "survival": 58.98
+  },
+  {
+   "id": 49,
+   "matches": 102,
+   "kill_rate": 52.7,
+   "survival": 47.3
+  },
+  {
+   "id": 51,
+   "matches": 100,
+   "kill_rate": 42,
+   "survival": 58
+  },
+  {
+   "id": 53,
+   "matches": 99,
+   "kill_rate": 51.26,
+   "survival": 48.74
+  },
+  {
+   "id": 9,
+   "matches": 99,
+   "kill_rate": 43.69,
+   "survival": 56.31
+  },
+  {
+   "id": 65,
+   "matches": 99,
+   "kill_rate": 55.56,
+   "survival": 44.44
+  },
+  {
+   "id": 54,
+   "matches": 98,
+   "kill_rate": 55.87,
+   "survival": 44.13
+  },
+  {
+   "id": 50,
+   "matches": 98,
+   "kill_rate": 48.98,
+   "survival": 51.02
+  },
+  {
+   "id": 66,
+   "matches": 97,
+   "kill_rate": 62.11,
+   "survival": 37.89
+  },
+  {
+   "id": 11,
+   "matches": 95,
+   "kill_rate": 55.53,
+   "survival": 44.47
+  },
+  {
+   "id": 12,
+   "matches": 94,
+   "kill_rate": 54.52,
+   "survival": 45.48
+  },
+  {
+   "id": 10,
+   "matches": 88,
+   "kill_rate": 51.14,
+   "survival": 48.86
+  },
+  {
+   "id": 14,
+   "matches": 88,
+   "kill_rate": 56.53,
+   "survival": 43.47
+  },
+  {
+   "id": 6,
+   "matches": 80,
+   "kill_rate": 41.56,
+   "survival": 58.44
+  },
+  {
+   "id": 7,
+   "matches": 77,
+   "kill_rate": 47.73,
+   "survival": 52.27
+  },
+  {
+   "id": 15,
+   "matches": 74,
+   "kill_rate": 46.96,
+   "survival": 53.04
+  },
+  {
+   "id": 27,
+   "matches": 1,
+   "kill_rate": 25,
+   "survival": 75
+  },
+  {
+   "id": 28,
+   "matches": 1,
+   "kill_rate": 75,
+   "survival": 25
+  }
+ ],
+ "patch": "10.3.0",
+ "start": "2026-11-24T16:04:00Z",
+ "end": "2026-12-26T16:00:00Z",
+ "updated": "2026-12-27T02:50:08+00:00"
+}

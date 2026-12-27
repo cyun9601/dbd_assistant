@@ -14,6 +14,7 @@
 
 외부 의존성 없음(urllib 만 사용) — exe 번들에 그대로 들어간다.
 """
+import datetime
 import json
 import re
 import urllib.request
@@ -35,6 +36,43 @@ def _get(url, timeout=20):
 
 # ---- 런타임용: 사용률 (안정 API) -------------------------------------------
 
+def chapter_patch():
+    # NightLight는 핫픽스들을 같은 챕터/미드챕터 통계로 묶는다.
+    notes = json.loads(Path(paths.bundle_path("patchnotes.json")).read_text(encoding="utf-8"))
+    return next(n["version"] for n in notes["patches"]
+                if not n["ptb"] and "preview" not in n["title"].lower()
+                and re.fullmatch(r"\d+\.\d+\.0", n["version"]))
+
+
+def fetch_map_stats(timeout=8):
+    """NightLight가 현재 집계하는 챕터의 맵별 표본을 가져온다."""
+    try:
+        page = _get(BASE + "/maps", timeout)
+        match = re.search(r'Since\s*(?:<!-- -->)?(\d+\.\d+\.\d+)', page)
+    except (OSError, ValueError):
+        match = None
+    patch = match[1] if match else chapter_patch()
+    data = json.loads(_get(f"{BASE}/api/v1/stats/global/maps?patch={patch}", timeout))["data"]
+    rows = []
+    seen = set()
+    for row in data["maps"]:
+        matches = row["matches"]
+        if matches == 0:
+            continue
+        rate = row["kill_rate"]
+        mid = row["id"]
+        if (type(matches) is not int or matches < 0 or type(mid) is not int or mid in seen
+                or type(rate) not in (int, float) or not 0 <= rate <= 100):
+            raise ValueError("NightLight 맵 통계 형식 오류")
+        seen.add(mid)
+        rows.append({"id": mid, "matches": matches, "kill_rate": rate,
+                     "survival": round(100 - rate, 2)})
+    if not rows or datetime.datetime.fromisoformat(data["start"]) >= datetime.datetime.fromisoformat(data["end"]):
+        raise ValueError("NightLight 맵 통계가 비어 있거나 기간이 잘못되었습니다.")
+    return {"maps": rows, "patch": patch, "start": data["start"], "end": data["end"],
+            "updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
+
+
 def fetch_usage(timeout=20):
     """역할별 사용률을 반환.
 
@@ -43,11 +81,7 @@ def fetch_usage(timeout=20):
      "survivor": {...}}
     rate 는 killer=kill_rate, survivor=escape_rate.
     """
-    # NightLight는 핫픽스들을 같은 챕터/미드챕터 통계로 묶는다.
-    notes = json.loads(Path(paths.bundle_path("patchnotes.json")).read_text(encoding="utf-8"))
-    patch = next(n["version"] for n in notes["patches"]
-                 if not n["ptb"] and "preview" not in n["title"].lower()
-                 and re.fullmatch(r"\d+\.\d+\.0", n["version"]))
+    patch = chapter_patch()
     out = {}
     for role in ("killer", "survivor"):
         d = json.loads(_get(f"{BASE}/api/v1/stats/global/{role}-perks?patch={patch}", timeout))["data"]

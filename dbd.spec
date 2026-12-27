@@ -58,6 +58,9 @@ datas += [
     ("killers.json", "."),           # 살인마 도감 데이터
     ("addons.json", "."),            # 애드온 데이터
     ("patchnotes.json", "."),        # 패치노트 (Steam 공식 공지)
+    ("map_names.json", "."),
+    ("map_stats.json", "."),
+    ("map_stats.js", "."),
     ("search.js", "."),
     ("synonyms.js", "."),
     ("tags.json", "."),

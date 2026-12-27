@@ -1,0 +1,410 @@
+{
+ "1": {
+  "name": "석탄 저장고 I",
+  "name_en": "Coal Tower I",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "2": {
+  "name": "신음하는 창고 I",
+  "name_en": "Groaning Storehouse I",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "3": {
+  "name": "고통의 제철소 I",
+  "name_en": "Ironworks of Misery I",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "4": {
+  "name": "쉘터 우즈 I",
+  "name_en": "Shelter Woods I",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "5": {
+  "name": "질식의 구덩이 I",
+  "name_en": "Suffocation Pit I",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "6": {
+  "name": "아자로프의 휴게소",
+  "name_en": "Azarov's Resting Place",
+  "realm": "오토헤이븐 폐차장",
+  "realm_en": "Autohaven Wreckers"
+ },
+ "7": {
+  "name": "피의 오두막",
+  "name_en": "Blood Lodge",
+  "realm": "오토헤이븐 폐차장",
+  "realm_en": "Autohaven Wreckers"
+ },
+ "8": {
+  "name": "가스 헤븐",
+  "name_en": "Gas Heaven",
+  "realm": "오토헤이븐 폐차장",
+  "realm_en": "Autohaven Wreckers"
+ },
+ "9": {
+  "name": "폐차장",
+  "name_en": "Wreckers' Yard",
+  "realm": "오토헤이븐 폐차장",
+  "realm_en": "Autohaven Wreckers"
+ },
+ "10": {
+  "name": "허름한 상점",
+  "name_en": "Wretched Shop",
+  "realm": "오토헤이븐 폐차장",
+  "realm_en": "Autohaven Wreckers"
+ },
+ "11": {
+  "name": "균열이 난 외양간",
+  "name_en": "Fractured Cowshed",
+  "realm": "콜드윈드 농장",
+  "realm_en": "Coldwind Farm"
+ },
+ "12": {
+  "name": "썩은 도살장",
+  "name_en": "Rancid Abattoir",
+  "realm": "콜드윈드 농장",
+  "realm_en": "Coldwind Farm"
+ },
+ "13": {
+  "name": "썩은 들판",
+  "name_en": "Rotten Fields",
+  "realm": "콜드윈드 농장",
+  "realm_en": "Coldwind Farm"
+ },
+ "14": {
+  "name": "톰슨 하우스",
+  "name_en": "The Thompson House",
+  "realm": "콜드윈드 농장",
+  "realm_en": "Coldwind Farm"
+ },
+ "15": {
+  "name": "고통의 개울",
+  "name_en": "Torment Creek",
+  "realm": "콜드윈드 농장",
+  "realm_en": "Coldwind Farm"
+ },
+ "16": {
+  "name": "교란된 병동",
+  "name_en": "Disturbed Ward",
+  "realm": "크로투스 프렌 정신병원",
+  "realm_en": "Crotus Prenn Asylum"
+ },
+ "17": {
+  "name": "캠벨 신부의 예배당",
+  "name_en": "Father Campbell's Chapel",
+  "realm": "크로투스 프렌 정신병원",
+  "realm_en": "Crotus Prenn Asylum"
+ },
+ "18": {
+  "name": "램프킨 레인",
+  "name_en": "Lampkin Lane",
+  "realm": "해든필드",
+  "realm_en": "Haddonfield"
+ },
+ "19": {
+  "name": "창백한 장미",
+  "name_en": "The Pale Rose",
+  "realm": "백워터 늪지대",
+  "realm_en": "Backwater Swamp"
+ },
+ "20": {
+  "name": "음침한 식료품 저장실",
+  "name_en": "Grim Pantry",
+  "realm": "백워터 늪지대",
+  "realm_en": "Backwater Swamp"
+ },
+ "21": {
+  "name": "치료관",
+  "name_en": "Treatment Theatre",
+  "realm": "레리 기념 연구소",
+  "realm_en": "Lery's Memorial Institute"
+ },
+ "22": {
+  "name": "어머니의 거처",
+  "name_en": "Mother's Dwelling",
+  "realm": "레드 포레스트",
+  "realm_en": "Red Forest"
+ },
+ "23": {
+  "name": "정화의 사원",
+  "name_en": "The Temple of Purgation",
+  "realm": "레드 포레스트",
+  "realm_en": "Red Forest"
+ },
+ "24": {
+  "name": "배드햄 유치원 I",
+  "name_en": "Badham Preschool I",
+  "realm": "스프링우드",
+  "realm_en": "Springwood"
+ },
+ "25": {
+  "name": "배드햄 유치원 II",
+  "name_en": "Badham Preschool II",
+  "realm": "스프링우드",
+  "realm_en": "Springwood"
+ },
+ "26": {
+  "name": "배드햄 유치원 III",
+  "name_en": "Badham Preschool III",
+  "realm": "스프링우드",
+  "realm_en": "Springwood"
+ },
+ "27": {
+  "name": "배드햄 유치원 IV",
+  "name_en": "Badham Preschool IV",
+  "realm": "스프링우드",
+  "realm_en": "Springwood"
+ },
+ "28": {
+  "name": "배드햄 유치원 V",
+  "name_en": "Badham Preschool V",
+  "realm": "스프링우드",
+  "realm_en": "Springwood"
+ },
+ "29": {
+  "name": "더 게임",
+  "name_en": "The Game",
+  "realm": "기디언 고기 공장",
+  "realm_en": "Gideon Meat Plant"
+ },
+ "30": {
+  "name": "가족의 거주지 I",
+  "name_en": "Family Residence I",
+  "realm": "야마오카 사유지",
+  "realm_en": "Yamaoka Estate"
+ },
+ "31": {
+  "name": "분노의 성소 I",
+  "name_en": "Sanctum of Wrath I",
+  "realm": "야마오카 사유지",
+  "realm_en": "Yamaoka Estate"
+ },
+ "32": {
+  "name": "오르몬드 산 리조트 I",
+  "name_en": "Mount Ormond Resort I",
+  "realm": "오르몬드",
+  "realm_en": "Ormond"
+ },
+ "33": {
+  "name": "지하 시설",
+  "name_en": "The Underground Complex",
+  "realm": "호킨스 국립 연구소",
+  "realm_en": "Hawkins National Laboratory"
+ },
+ "34": {
+  "name": "죽은 개 주점",
+  "name_en": "Dead Dawg Saloon",
+  "realm": "글렌베일의 무덤",
+  "realm_en": "Grave of Glenvale"
+ },
+ "35": {
+  "name": "미드위치 초등학교",
+  "name_en": "Midwich Elementary School",
+  "realm": "사일런트 힐",
+  "realm_en": "Silent Hill"
+ },
+ "36": {
+  "name": "라쿤 시티 경찰서",
+  "name_en": "Raccoon City Police Station",
+  "realm": "라쿤 시티",
+  "realm_en": "Raccoon City"
+ },
+ "37": {
+  "name": "까마귀 둥지",
+  "name_en": "Eyrie of Crows",
+  "realm": "버려진 묘지",
+  "realm_en": "Forsaken Boneyard"
+ },
+ "38": {
+  "name": "기쁨의 정원",
+  "name_en": "Garden of Joy",
+  "realm": "시든 섬",
+  "realm_en": "Withered Isle"
+ },
+ "39": {
+  "name": "라쿤 시티 경찰서 서관",
+  "name_en": "R.C.P.S. West Wing",
+  "realm": "라쿤 시티",
+  "realm_en": "Raccoon City"
+ },
+ "40": {
+  "name": "라쿤 시티 경찰서 동관",
+  "name_en": "R.C.P.S. East Wing",
+  "realm": "라쿤 시티",
+  "realm_en": "Raccoon City"
+ },
+ "41": {
+  "name": "산산조각 난 광장",
+  "name_en": "The Shattered Square",
+  "realm": "황폐한 광장",
+  "realm_en": "The Decimated Borgo"
+ },
+ "42": {
+  "name": "토바 착륙지",
+  "name_en": "Toba Landing",
+  "realm": "드바르카 딥우드",
+  "realm_en": "Dvarka Deepwood"
+ },
+ "43": {
+  "name": "노스트로모 잔해",
+  "name_en": "Nostromo Wreckage",
+  "realm": "드바르카 딥우드",
+  "realm_en": "Dvarka Deepwood"
+ },
+ "44": {
+  "name": "석탄 저장고 II",
+  "name_en": "Coal Tower II",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "45": {
+  "name": "신음하는 창고 II",
+  "name_en": "Groaning Storehouse II",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "46": {
+  "name": "고통의 제철소 II",
+  "name_en": "Ironworks of Misery II",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "47": {
+  "name": "쉘터 우즈 II",
+  "name_en": "Shelter Woods II",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "48": {
+  "name": "질식의 구덩이 II",
+  "name_en": "Suffocation Pit II",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "49": {
+  "name": "석탄 저장고",
+  "name_en": "Coal Tower",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "50": {
+  "name": "신음하는 창고",
+  "name_en": "Groaning Storehouse",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "51": {
+  "name": "고통의 제철소",
+  "name_en": "Ironworks of Misery",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "52": {
+  "name": "쉘터 우즈",
+  "name_en": "Shelter Woods",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "53": {
+  "name": "질식의 구덩이",
+  "name_en": "Suffocation Pit",
+  "realm": "맥밀란 사유지",
+  "realm_en": "The MacMillan Estate"
+ },
+ "54": {
+  "name": "그린빌 광장",
+  "name_en": "Greenville Square",
+  "realm": "시든 섬",
+  "realm_en": "Withered Isle"
+ },
+ "55": {
+  "name": "잊힌 폐허",
+  "name_en": "Forgotten Ruins",
+  "realm": "황폐한 광장",
+  "realm_en": "The Decimated Borgo"
+ },
+ "56": {
+  "name": "오르몬드 산 리조트 II",
+  "name_en": "Mount Ormond Resort II",
+  "realm": "오르몬드",
+  "realm_en": "Ormond"
+ },
+ "57": {
+  "name": "오르몬드 산 리조트 III",
+  "name_en": "Mount Ormond Resort III",
+  "realm": "오르몬드",
+  "realm_en": "Ormond"
+ },
+ "58": {
+  "name": "오르몬드 산 리조트",
+  "name_en": "Mount Ormond Resort",
+  "realm": "오르몬드",
+  "realm_en": "Ormond"
+ },
+ "59": {
+  "name": "가족의 거주지 II",
+  "name_en": "Family Residence II",
+  "realm": "야마오카 사유지",
+  "realm_en": "Yamaoka Estate"
+ },
+ "60": {
+  "name": "가족의 거주지",
+  "name_en": "Family Residence",
+  "realm": "야마오카 사유지",
+  "realm_en": "Yamaoka Estate"
+ },
+ "61": {
+  "name": "분노의 성소 II",
+  "name_en": "Sanctum of Wrath II",
+  "realm": "야마오카 사유지",
+  "realm_en": "Yamaoka Estate"
+ },
+ "62": {
+  "name": "분노의 성소",
+  "name_en": "Sanctum of Wrath",
+  "realm": "야마오카 사유지",
+  "realm_en": "Yamaoka Estate"
+ },
+ "63": {
+  "name": "오르몬드 호수 광산",
+  "name_en": "Ormond Lake Mine",
+  "realm": "오르몬드",
+  "realm_en": "Ormond"
+ },
+ "64": {
+  "name": "죽음의 모래",
+  "name_en": "Dead Sands",
+  "realm": "버려진 묘지",
+  "realm_en": "Forsaken Boneyard"
+ },
+ "65": {
+  "name": "프레디 파즈베어의 피자가게",
+  "name_en": "Freddy Fazbear's Pizza",
+  "realm": "시든 섬",
+  "realm_en": "Withered Isle"
+ },
+ "66": {
+  "name": "무너진 피난처",
+  "name_en": "Fallen Refuge",
+  "realm": "시든 섬",
+  "realm_en": "Withered Isle"
+ },
+ "67": {
+  "name": "트릭스터의 망상",
+  "name_en": "Trickster's Delusion",
+  "realm": "잠들지 않는 구역",
+  "realm_en": "Sleepless District"
+ },
+ "68": {
+  "name": "하츠혼 쇼핑몰",
+  "name_en": "Hartshorne Mall",
+  "realm": "교외 주택가",
+  "realm_en": "The Subdivisions"
+ }
+}

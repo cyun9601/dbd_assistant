@@ -134,10 +134,14 @@ def pending_perk_updates():
     released = {p['version'] for p in data.get('patches', [])
                 if not p.get('ptb') and 'preview' not in p.get('title', '').lower()
                 and p.get('date', '9999') <= TODAY}
+    def version_number(v):
+        return tuple(map(int, re.findall(r'\d+', v)[:3]))
+
+    latest = max((version_number(v) for v in released), default=())
     out = {}
     for pt in data.get('patches') or []:
         ver = pt.get('version')
-        if not ver or not pt.get('ptb') or ver in released:
+        if not ver or not pt.get('ptb') or version_number(ver) <= latest:
             continue
         if not is_upcoming(patch_release_date(ver) or PATCH_DATES.get(ver)):
             continue                      # 이미 나온 패치

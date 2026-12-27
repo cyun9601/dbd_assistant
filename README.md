@@ -10,6 +10,12 @@
 > (생존자) `"발전기 다 고치면 빨라지는 거"` → 아드레날린 …
 
 각 퍽이 실제로 **얼마나 많이 쓰이는지**(🔥 사용률)도 카드에 함께 보여줍니다 — [nightlight.gg](https://nightlight.gg/perks) 의 커뮤니티 통계 기반. 전체 보기는 **사용률 높은 순**이 기본입니다.
+
+**🗺️ 맵 통계**에서 [NightLight](https://nightlight.gg/maps)에 올라온 경기의 맵별 생존율, 처치율, 경기 수를 봅니다. 생존율은 100%에서 처치율을 뺀 값입니다. 한영 맵 이름·영역 검색과 최소 경기 수 필터를 지원합니다. 표본이 30경기 미만이면 별도로 표시합니다.
+
+탭을 열거나 앱으로 돌아올 때, 그리고 탭이 보이는 동안 5분마다 최신 통계를 요청합니다. **새로고침**으로 직접 조회할 수도 있습니다. 실제 집계는 NightLight에서 갱신하며, 집계 기간과 앱의 마지막 조회 성공 시각은 한국 시간으로 표시합니다. 연결에 실패하면 이번 실행에서 마지막으로 받은 통계 또는 앱에 포함된 통계를 표시합니다.
+
+**📜 패치노트**는 한국어로 열립니다. 버전·날짜·제목으로 검색한 뒤 **원문 보기**로 영어 공지를, **한국어 보기**로 번역을 볼 수 있습니다. 번역에는 기계 번역이 포함되어 있습니다.
 한글 번역이 의심스러우면 카드의 **🇬🇧 영어 원문** 버튼으로 영어 퍽 이름·설명 원문을 펼쳐 볼 수 있습니다.
 
 **⚙️ 언어 설정** — 설정에서 ① **표시 언어**(한국어/English, 카드에 보여줄 언어 · 검색과 무관)와 ② **검색 범위**(동일 언어 검색 / 다국어 검색)를 고를 수 있습니다. *다국어 검색*은 한국어·영어 어느 쪽으로 입력해도 매칭되며, 세 검색 모드 모두에 적용됩니다.
@@ -184,13 +190,15 @@ deadbydaylight.wiki.gg(공식 위키)에서 살인마·생존자 퍽의 **영어
 
 ```bash
 python update_patchnotes_from_steam.py            # 최근 공지 50개에서 패치노트만 추림
-python update_patchnotes_from_steam.py --count 100
+python update_patchnotes_from_steam.py --count 1000  # 이전 공지도 20건씩 조회
 ```
 
 Steam 공식 공지(스토어 뉴스와 같은 원문)에서 패치노트를 받아 `patchnotes.json` 을 굽습니다 —
 앱의 **📜 패치노트** 탭이 서버 `GET /patchnotes` 로 읽습니다. 본문 BBCode 는 앱이 그대로 그릴 수 있는
 최소 HTML(`<b>`/`<i>`/`<a>`)과 블록 목록(h2/h3/p/li + 중첩 깊이)으로 바꾸고, 오프라인에서 못 받는
-이미지는 버립니다. **본문은 공식 원문(영어)** 그대로입니다 — Steam 에 한국어판 공지가 없습니다.
+이미지는 버립니다. 수집기는 원문이 바뀌지 않은 제목과 문단의 번역을 유지합니다.
+신규 또는 변경된 항목은 `glossary.json`을 참고해 `title_ko`와 각 블록의 `ko`에 일반 텍스트로 번역을 채웁니다.
+번역이 없는 부분은 영어로 표시됩니다. 초기 공지 중 상세 내역이 링크로만 공개된 경우에는 원문 링크를 확인하세요.
 
 각 패치가 언급한 퍽은 `perk_ids` 로 뽑아 둡니다. 앱은 이를 **한글 퍽 이름 칩**으로 보여주고, 누르면
 그 자리에서 퍽 카드를 펼칩니다. 공식 노트는 라이선스 만료 이름(예: *Keep Them Waiting*)을 쓰므로
@@ -275,14 +283,16 @@ python -m PyInstaller --noconfirm --clean dbd.spec
 | `synonyms.js` | DBD 한글 게임 용어 유의어 사전 (편집 가능) |
 | `server.py` | 로컬 서버 — 정적 파일 + `/ask`(LLM 정밀 검색) + `/killers`·`/addons`(살인마 도감) + `/config`(키 입력/저장) + `/usage`(실시간 사용률) + `/events`(음성 검색 SSE) + `/voice/*` |
 | `voice.py` | 음성 검색 — 전역 단축키(Win32 `RegisterHotKey`, ctypes) + 마이크 녹음(`sounddevice`) + OpenAI 음성 인식 + SSE 브로드캐스트 |
-| `nightlight.py` | nightlight.gg 퍽 사용률 수집 (런타임 API + 빌드 시 slug↔id 매핑, 외부 의존성 없음) |
+| `nightlight.py` | NightLight 퍽 사용률과 맵 통계 수집 |
+| `map_names.json` · `map_stats.json` | NightLight 맵 ID별 한영 이름과 오프라인 통계 |
+| `map_stats.js` | 맵 통계 화면, 검색·정렬 및 자동 갱신 |
 | `app.py` | exe/네이티브 창 진입점 — 서버 스레드 + pywebview (없으면 브라우저 폴백) |
 | `paths.py` | 실행 경로 해석 — 번들 자산(읽기) vs 사용자 데이터(`%APPDATA%`, 쓰기) 분리 |
 | `secrets_store.py` | API 키 저장소 — Windows DPAPI 암호화 (ctypes, 의존성 없음) |
 | `perks.json` | 퍽 데이터 (서버가 `GET /perks` 로 프런트에 제공 · 빌드가 사용, 자동 생성 · `role` 포함) |
 | `icons/` | 퍽 아이콘 327개 — `icons/killer/` 148 + `icons/survivor/` 179 (진영별 폴더, 오프라인용) |
 | `killers.json` / `addons.json` | 살인마(43) · 애드온(860) 데이터 — `update_killers_from_wiki.py` 로 생성 · 서버가 `/killers`·`/addons` 로 제공 |
-| `patchnotes.json` | 패치노트(Steam 공식 공지 15개) — `update_patchnotes_from_steam.py` 로 생성 · 서버가 `/patchnotes` 로 제공 |
+| `patchnotes.json` | Steam 영어 공지와 한국어 번역 · 서버가 `/patchnotes` 로 제공 |
 | `update_en_from_wiki.py` | 퍽 영어 설명·아이콘 갱신 (deadbydaylight.wiki.gg) |
 | `update_killers_from_wiki.py` | 살인마 개요·파워·애드온 갱신 (deadbydaylight.wiki.gg) → `killers.json`/`addons.json`/아이콘 |
 | `update_patchnotes_from_steam.py` | 패치노트 수집 (Steam 공식 공지) → `patchnotes.json` |

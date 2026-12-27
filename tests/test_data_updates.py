@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import update_en_from_wiki as wiki
 import update_patchnotes_from_steam as steam
+import nightlight
 from data_corrections import apply_corrections
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,6 +18,33 @@ def read(name):
 
 
 class PatchParserTests(unittest.TestCase):
+    def test_steam_pagination_and_legacy_lists(self):
+        pages = [{'events': [{'gid': i} for i in range(20)]}, {'events': [{'gid': 20}]}]
+        with patch.object(steam, 'fetch', side_effect=map(json.dumps, pages)) as get:
+            self.assertEqual(len(list(steam.fetch_events(50))), 21)
+            self.assertIn('offset=20&count=20', get.call_args.args[0])
+        blocks = steam.to_blocks('Intro\n[h2]Fixes[/h2][list][*]A\n[*]B[list][*]C[/list][/list]')
+        self.assertEqual([b['html'] for b in blocks], ['Intro', 'Fixes', 'A', 'B', 'C'])
+        self.assertEqual([b.get('lvl') for b in blocks], [None, None, 0, 0, 1])
+        self.assertRegex('5.7.0 | Public Test Build', steam.PTB_RE)
+        self.assertRegex('3.2.0 | PLAYER TEST BUILD', steam.PTB_RE)
+
+    def test_translation_is_preserved_only_for_unchanged_text(self):
+        article = {'id': '1', 'title': '8.0.2', 'title_ko': '패치',
+                   'blocks': [{'html': 'Kept', 'ko': '유지'}, {'html': 'Before', 'ko': '변경 전'}]}
+        event = {'gid': '1', 'event_name': '8.0.2', 'rtime32_start_time': 1700000000,
+                 'announcement_body': {'body': '[p]Kept[/p][p]After[/p]'}}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp, 'patchnotes.json')
+            path.write_text(json.dumps({'patches': [article]}), encoding='utf8')
+            with patch.object(steam, 'HERE', tmp), patch.object(steam, 'perk_index', return_value={}), \
+                    patch.object(steam, 'fetch_events', return_value=[event]):
+                steam.main()
+            result = json.loads(path.read_text(encoding='utf8'))['patches'][0]
+        self.assertEqual(result['title_ko'], '패치')
+        self.assertEqual(result['blocks'][0]['ko'], '유지')
+        self.assertNotIn('ko', result['blocks'][1])
+
     def test_hotfix_suffix_is_preserved(self):
         self.assertEqual(steam.VERSION_RE.search('10.1.2a | Patch Notes')[1], '10.1.2a')
 
@@ -46,6 +74,17 @@ class PatchParserTests(unittest.TestCase):
 
 
 class PendingTransitionTests(unittest.TestCase):
+    def test_old_ptb_without_a_matching_live_announcement_is_not_upcoming(self):
+        data = {'patches': [
+            {'version': '10.3.2b', 'ptb': False, 'date': '2026-12-17'},
+            {'version': '5.7.0', 'ptb': True, 'perk_updates': ['old']}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, 'patchnotes.json').write_text(json.dumps(data), encoding='utf8')
+            with patch.object(wiki, 'HERE', tmp), patch.object(wiki, 'TODAY', '2026-12-27'), \
+                    patch.object(wiki, 'patch_release_date') as lookup:
+                self.assertEqual(wiki.pending_perk_updates(), {})
+                lookup.assert_not_called()
+
     def test_previous_release_is_promoted_before_next_ptb(self):
         perk = {'name': '퍽', 'owner': '공용', 'desc_text': '옛 설명',
                 'desc_html': '옛 설명', 'desc_html_en': 'old', 'desc_text_en': 'old',
@@ -84,12 +123,48 @@ class PendingTransitionTests(unittest.TestCase):
                 self.assertEqual(wiki.pending_perk_updates(), {'new': '10.2.0'})
 
 
+class NightLightTests(unittest.TestCase):
+    def test_live_maps_use_current_chapter_and_ignore_zero_samples(self):
+        data = {'start': '2026-11-24T16:04:00Z', 'end': '2026-12-26T16:00:00Z', 'maps': [
+            {'id': 1, 'matches': 0}, {'id': 68, 'matches': 653, 'kill_rate': 56.01}]}
+        with patch.object(nightlight, '_get', side_effect=['Since <!-- -->10.4.0', json.dumps({'data': data})]) as get:
+            result = nightlight.fetch_map_stats()
+            self.assertIn('maps?patch=10.4.0', get.call_args.args[0])
+            self.assertEqual(result['maps'], [dict(data['maps'][1], survival=43.99)])
+        data['maps'][1]['kill_rate'] = None
+        with patch.object(nightlight, '_get', side_effect=['Since 10.4.0', json.dumps({'data': data})]):
+            with self.assertRaises(ValueError):
+                nightlight.fetch_map_stats()
+
+    def test_cached_map_names_and_rates(self):
+        names = read('map_names.json')
+        rows = read('map_stats.json')['maps']
+        self.assertTrue(rows)
+        self.assertEqual(len(rows), len({m['id'] for m in rows}))
+        for row in rows:
+            name = names[str(row['id'])]
+            self.assertTrue(all(name[field] for field in ('name', 'name_en', 'realm', 'realm_en')))
+            self.assertAlmostEqual(row['kill_rate'] + row['survival'], 100)
+            self.assertGreater(row['matches'], 0)
+
+
 class UpdatedDatasetTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.perks = read('perks.json')
         cls.notes = read('patchnotes.json')
         cls.by_id = {p['id']: p for p in cls.perks}
+
+    def test_archive_preserves_english_and_korean_blocks(self):
+        notes = self.notes['patches']
+        self.assertEqual(len(notes), len({p['id'] for p in notes}))
+        self.assertTrue({'1.0.1', '8.7.2', '9.4.2', '10.3.2b'} <= {p['version'] for p in notes})
+        self.assertGreater(len(next(p for p in notes if p['version'] == '8.7.2')['blocks']), 20)
+        for p in notes:
+            self.assertTrue(p['title_ko'] and p['title'] and p['blocks'])
+            for b in p['blocks']:
+                self.assertTrue(b['html'] and b['ko'].strip(), p['title'])
+                self.assertNotRegex(b['ko'], r'ZX[A-Z]')
 
     def test_10_2_0_live_notes_are_collected_and_pending_descriptions_promoted(self):
         live = next(p for p in self.notes['patches'] if p['version'] == '10.2.0' and not p['ptb'])
