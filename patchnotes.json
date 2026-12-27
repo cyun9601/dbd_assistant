@@ -1,9 +1,511 @@
 {
  "source": "Steam 공식 공지 (Dead by Daylight)",
  "source_url": "https://store.steampowered.com/news/app/381210",
- "fetched": "2026-12-02",
+ "fetched": "2026-12-27",
  "note": "본문은 공식 원문(영어) 그대로입니다 — Steam 에 한국어판 공지가 없습니다.",
  "patches": [
+  {
+   "id": "716798261583677551",
+   "version": "10.3.2b",
+   "title": "Live Balance Update | December 17, 2026",
+   "date": "2026-12-17",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/716798261583677551",
+   "perk_ids": [],
+   "perk_updates": [],
+   "blocks": [
+    {
+     "t": "p",
+     "html": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank you!) has helped shape some additional tweaks to those Killers. It's important to remember that while the Backend Tunables system allows us to make small number adjustments to Killers and basekit values, the system doesn't support addons yet, so if you're jonesing for addon changes, these would have to wait for a full patch release."
+    },
+    {
+     "t": "p",
+     "html": "With that said, grab a warm drink (I'll be over here with a peppermint mocha) and read on for the latest batch of Live Balance changes!"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Legion</b>"
+    },
+    {
+     "t": "li",
+     "html": "Increased Feral Frenzy gauge recharge to 14s <i>(was 13s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased base Feral Frenzy movement speed to 5.4 m/s <i>(was 5.6 m/s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The combination of both the base Feral Frenzy movement speed and cooldown reduction had a positive impact on overall Kill Rate for The Legion (great!) However, some addons synergize too well with these changes (notably Never-Sleep Pills). Since we aren’t able to adjust the addons at the core of this with Backend Tunables, we’re decreasing the base movement speed while in Frenzy and will address Never-Sleep Pills' synergy in a future update and re-assess the previous buff.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Judgment</b>"
+    },
+    {
+     "t": "li",
+     "html": "Decreased Divine Light's cooldown to 7s <i>(was 8s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Zealous state duration to 45s <i>(was 30s) </i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The Judgment trended downwards in terms of Kill Rate to a spot below where we are comfortable with. We're slightly decreasing the Divine Light cooldown and increasing the Zealous duration to allow more opportunities to use Divine Light while in the Zealous state and will continue to monitor their performance. </i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Mastermind</b>"
+    },
+    {
+     "t": "li",
+     "html": "Decreased per infection cooldown to 0.55s <i>(was 0.75s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: We've noticed The Mastermind benefiting from the updated per-infection cooldown reduction a little more than we'd anticipated. We're dialing this value back a little bit but will keep a close eye on it.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Skull Merchant</b>"
+    },
+    {
+     "t": "li",
+     "html": "Increased Hindered status effect duration to 4s <i>(was 3s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Killer Instinct duration to 4s <i>(was 3s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Drone Inspection angle to 30 <i>(was 20)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The Skull Merchant now has more opportunities to outplay tiles, but her Hindered has felt a little underwhelming after the recent change – we appreciate all the feedback on that! We're buffing the duration to give her a bit more time to catch up and hit Survivors. Additionally, we're increasing the Killer Instinct duration which provides clear feedback of the Hindered status effect's duration. Finally, we heard your feedback about the angle when trying to inspect a Drone being a little tight, so we're making it a little bit larger.</i>"
+    },
+    {
+     "t": "p",
+     "html": "Closing things out with a reminder, this update doesn’t require a download and is applied to <b>all </b>platforms, but players will need to restart their game for the changes to take effect. We’re keeping a close eye on these changes, so please share any and all feedback with us."
+    },
+    {
+     "t": "p",
+     "html": "As always, thanks for always showing up with such insightful feedback, folks!"
+    }
+   ]
+  },
+  {
+   "id": "716798261583675971",
+   "version": "10.3.2a",
+   "title": "Live Balance Update | December 10, 2026",
+   "date": "2026-12-10",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/716798261583675971",
+   "perk_ids": [],
+   "perk_updates": [],
+   "blocks": [
+    {
+     "t": "p",
+     "html": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to <b>Live Balance Updates</b>! This time, we're tackling a few different areas that have been on our radar. From a previously teased nerf to The Judgment, to some buffs to Killers with high pick rates who are underperforming, to a suite of adjustments for The Skull Merchant, there’s a lot to dig into here!"
+    },
+    {
+     "t": "p",
+     "html": "As a reminder, this update doesn’t require a download and is applied to <b>all </b>platforms, but players will need to restart their game for the changes to take effect. We’re keeping a close eye on these changes, so please share any and all feedback with us!"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Judgment</b>"
+    },
+    {
+     "t": "li",
+     "html": "Decreased Zealous duration to 30s <i>(was 60s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Divine Light cooldown to 8s <i>(was 6)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The Judgment has been a top performer since its release. The Zealous state grants the ability to redirect Divine Light, making it even more powerful than it already is. By decreasing Zealous' duration, players will need to prioritize quicker follow ups to keep it active. Additionally, Divine Light has a very low cooldown for how strong it is, so we're increasing that to give Survivors more breathing room.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Legion</b>"
+    },
+    {
+     "t": "li",
+     "html": "Increased movement speed during Feral Frenzy to 5.6 m/s <i>(was 5.2 m/s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased time for Feral Frenzy gauge to fully recharge to 13 <i>(was 15s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The Legion is among the most used Killers, but among the lowest performers (of the most used). Feral Frenzy's excitement comes from going fast and slashing, so we're bumping its speed a little bit, while also reducing the time it takes to recharge so they can re-enter those high-speed chases more quickly.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Mastermind</b>"
+    },
+    {
+     "t": "li",
+     "html": "Increased Virulent Bound movement speed to 15 m/s <i>(was 14 m/s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Virulent Bound cooldown reduction per Uroboros Infection to 0.75s <i>(was 0.5s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The Mastermind is consistently among the most used Killers. However, his performance is on the lower end. To that effect, we’re increasing the Virulent Bound movement speed to give him an edge around loops and increasing the cooldown reduction per infection to reward its spread.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Wraith</b>"
+    },
+    {
+     "t": "li",
+     "html": "Decreased Terror Radius to 24m <i>(was 32m)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased post-Uncloak movement speed bonus duration to 1.1s <i>(was 1s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: A while ago, we updated the Terror Radii for various Killers, including some stealth Killers. The Wraith was cloaked at the time and didn't get the same treatment, so we’ve decreased his Terror Radius to match those changes. Even further back, we had also increased his post-Uncloak speed to 1.25s - that was a bit strong – so we're splitting the difference to help him reach his targets more easily post-Uncloak.</i>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Skull Merchant</b>"
+    },
+    {
+     "t": "li",
+     "html": "Decreased Drone deployment cooldown to 6s <i>(was 7s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased Drone initialization time to 0.1s <i>(was 0.3s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased maximum time to Hack a Drone to 10s <i>(was 30s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased Drone's Disabled state duration to 20s <i>(was 45s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased time to bring up Radar to 0.3s <i>(was 0.5s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased the cooldown to actions while Inspecting a Drone to 0.5s <i>(was 1s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased base Drone rotation to 120 <i>(was 105)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Increased Scanned Survivor visibility on the Radar to 30s <i>(was 12s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased Drone targeting angle to 20 <i>(was 45 – more precision when targeting!)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Removed the ability to recall Disabled Drones",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Decreased the Hindered status effect duration to 3s <i>(was 6s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "p",
+     "html": "<i>Dev note: The Skull Merchant has been underperforming for a while, so we’re expanding her kit's depth by making it faster and increasing her lethality. Some dedicated players developed a strategy called \"Laser Tag\", and we're leaning into that. For those of you who don't know, Laser Tagging is the preemptive deployment of a Drone facing in the direction a Survivor <b>will be</b> to Scan them as soon as the Drone is ready. On the flip side, her Hindered is among the strongest. We've lowered its duration, as Survivors often slow down when dodging scan lines, making the original duration feel like a double-whammy. Of course, a bigger update is still in the works and we’re excited to share more when the time is right!</i>"
+    }
+   ]
+  },
+  {
+   "id": "692027738464192952",
+   "version": "10.3.2",
+   "title": "10.3.2 | Bugfix Patch",
+   "date": "2026-12-08",
+   "ptb": false,
+   "url": "https://store.steampowered.com/news/app/381210/view/692027738464192952",
+   "perk_ids": [],
+   "perk_updates": [],
+   "blocks": [
+    {
+     "t": "h2",
+     "html": "<b>Content</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Killer Updates</b>"
+    },
+    {
+     "t": "p",
+     "html": "<b>The Terrifier</b>"
+    },
+    {
+     "t": "li",
+     "html": "Reduced Bag of Toys cooldown to 8s. <i>(was 10s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Reduced the maximum Deadliness cap for Toys to 5 points. <i>(was 6 points)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Endurance now protects Survivors from damage but no longer prevents Torture. The most recently applied Torture effect will still afflict the Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Flail can now hit multiple Survivors and obstructions doesn't end the swing.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Reduced the cooldown reduction effect of the Duct Tape addon to 3s. <i>(was 4s)</i>",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Bone Chill Event</b>"
+    },
+    {
+     "t": "p",
+     "html": "The Bone Chill in-game event is live NOW and will run until January 5, 2027 at 11:00 AM ET."
+    },
+    {
+     "t": "h3",
+     "html": "<b>Chaos Shuffle Modifier</b>"
+    },
+    {
+     "t": "p",
+     "html": "Chaos shuffle is returning! The event will be live from January 12 to 19, 2027."
+    },
+    {
+     "t": "h2",
+     "html": "<b>Bug Fixes</b>"
+    },
+    {
+     "t": "h3",
+     "html": "<b>Audio</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Basic Attack's tap sound effect could still be heard while The Terrifier's power was on cooldown.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where a specific sound effect was missing when a Killer interrupted a Survivor during a vault or found them in a locker.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivor grunts overlapped when removing a reverse bear trap.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivor grunts overlapped when failing skill checks in a Cage of Atonement or Cage of Corruption.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivor grunts overlapped when stunning a Killer with the Power Struggle perk.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivor grunts overlapped each other during wiggle skill checks.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Animatronic had no mechanical sound effects when moving his joints during hooking and when using doors.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Bots</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Survivor Bots couldn’t vault a window on the Vat Room tile of The Game map.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Characters</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Dark Lord's camera view clips within the Killer's body during multiple interactions.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where Mikaela's 'Chills and Thrills' legs and 'Violet Off-Shoulder Top' torso have a visible seam when equipped together.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the camera could get stuck inside The Good Guy's head during certain camera transitions.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with The Knight’s Iridescent Company Banner add-on, where the Entity blocking the exit disappeared when a Guard hit a Survivor.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Blackened Heart add-on prevented the raise of the maximum Deadliness requirement when a Toy attained max Deadliness with the add-on.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Flail at max Deadliness could bypass Dead Hard on Tortured Survivors.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Jonathan's Skull add-on would sometimes give 2 tokens if a healthy Survivor was damaged by a Toy.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier did not consistently get chase emblem points when damaging Survivors with his power.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the basic hit score event was missing when damaging Survivors with specific Killer powers.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Environment/Maps</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Hartshorne Mall where Killers could land on top of walls in the lower section of the Atrium",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in the MacMillan Estate Realm where a hooked Survivor near the unique tree would block the path of players.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue in Gas Heaven where The Nurse could Blink on top of a shed adjacent to the gas station.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>Perks</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where The Terrifier's Bag of Toys did not trigger Hex: The Third Seal.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue that allowed instantaneous vaults when using Windows of Opportunity.",
+     "lvl": 0
+    },
+    {
+     "t": "h3",
+     "html": "<b>UI</b>"
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Trial result text only appeared for a fraction of a second and the Tally screen popped in without proper animation.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Tally screen displayed the wrong Bloodpoints amounts.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the emblem progress bar would be displayed as gray in the Tally screen.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue with the transition animation when navigating to the emblem page in the Tally screen.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Free Gift popup in the Store had to be closed twice.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "Fixed an issue where the Bloodweb would become unresponsive after interacting with the center node under specific conditions.",
+     "lvl": 0
+    },
+    {
+     "t": "h2",
+     "html": "<b>Known Issues</b>"
+    },
+    {
+     "t": "li",
+     "html": "In Chaos Shuffle, perks will be visible when opening the Loadout tab, although they cannot be equipped due to perks being randomized in this game mode.",
+     "lvl": 0
+    },
+    {
+     "t": "li",
+     "html": "On Epic Games Store, if a Party creation host leaves a Survivor lobby, the other member will receive a Party Creation Failed error message and will not be able to join matches unless the game is restarted.",
+     "lvl": 0
+    }
+   ]
+  },
   {
    "id": "692027103749606278",
    "version": "10.3.1",

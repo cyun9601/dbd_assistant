@@ -3488,13 +3488,13 @@
   "killer_id": "The_Legion",
   "name_en": "Never-Sleep Pills",
   "rarity": "uncommon",
-  "desc_html_en": "Highly caffeinated tablets to make you extra sharp for exams or draining activities.<br>• <b>Extends</b> the duration of <i>Feral Frenzy</i> by <b><span class=\"Highlight1\">+10 seconds</span></b>.<br>• <b>Reduces</b> the starting Movement speed of <i>Feral Frenzy</i> to <b><span class=\"Highlight1\">4.6 m/s</span></b>.<br>• Grants a stack-able <b>+100</b> bonus Bloodpoints for successful <i>Feral Slashes</i>, up to a maximum of <b><span class=\"Highlight3\">+500</span></b>.",
-  "desc_text_en": "Highly caffeinated tablets to make you extra sharp for exams or draining activities. Extends the duration of Feral Frenzy by +10 seconds. Reduces the starting Movement speed of Feral Frenzy to 4.6 m/s. Grants a stack-able +100 bonus Bloodpoints for successful Feral Slashes, up to a maximum of +500.",
+  "desc_html_en": "Highly caffeinated tablets to make you extra sharp for exams or draining activities.<br>• <b>Extends</b> the duration of <i>Feral Frenzy</i> by <b><span class=\"Highlight1\">+10 seconds</span></b>.<br>• <b>Reduces</b> the starting Movement speed of <i>Feral Frenzy</i> by <b><span class=\"Highlight1\">-0.6 m/s</span></b>.<br>• Grants a stack-able <b>+100</b> bonus Bloodpoints for successful <i>Feral Slashes</i>, up to a maximum of <b><span class=\"Highlight3\">+500</span></b>.",
+  "desc_text_en": "Highly caffeinated tablets to make you extra sharp for exams or draining activities. Extends the duration of Feral Frenzy by +10 seconds. Reduces the starting Movement speed of Feral Frenzy by -0.6 m/s. Grants a stack-able +100 bonus Bloodpoints for successful Feral Slashes, up to a maximum of +500.",
   "icon_file": "icons/addon/IconAddon_never-SleepPills.webp",
   "name": "잠 깨는 약",
-  "desc_html": "시험이나 진 빠지는 활동을 위해 특별히 예민하게 만들어주는 고카페인 정제.<br>• <i>맹수의 광란</i>의 지속 시간을 <b><span class=\"Highlight1\">+10초</span></b> <b>연장</b>합니다.<br>• <i>맹수의 광란</i>의 시작 이동 속도를 <b><span class=\"Highlight1\">4.6 m/s</span></b>로 <b>감소</b>시킵니다.<br>• 성공적인 <i>맹수의 참격</i>에 대해 중첩 가능한 <b>+100</b> 추가 블러드포인트를, 최대 <b><span class=\"Highlight3\">+500</span></b>까지 부여합니다.",
-  "desc_text": "시험이나 진 빠지는 활동을 위해 특별히 예민하게 만들어주는 고카페인 정제. 맹수의 광란의 지속 시간을 +10초 연장합니다. 맹수의 광란의 시작 이동 속도를 4.6 m/s로 감소시킵니다. 성공적인 맹수의 참격에 대해 중첩 가능한 +100 추가 블러드포인트를, 최대 +500까지 부여합니다.",
-  "search_blob": "잠 깨는 약 Never-Sleep Pills 시험이나 진 빠지는 활동을 위해 특별히 예민하게 만들어주는 고카페인 정제. 맹수의 광란의 지속 시간을 +10초 연장합니다. 맹수의 광란의 시작 이동 속도를 4.6 m/s로 감소시킵니다. 성공적인 맹수의 참격에 대해 중첩 가능한 +100 추가 블러드포인트를, 최대 +500까지 부여합니다. Highly caffeinated tablets to make you extra sharp for exams or draining activities. Extends the duration of Feral Frenzy by +10 seconds. Reduces the starting Movement speed of Feral Frenzy to 4.6 m/s. Grants a stack-able +100 bonus Bloodpoints for successful Feral Slashes, up to a maximum of +500."
+  "desc_html": "시험이나 진 빠지는 활동을 위해 특별히 예민하게 만들어주는 고카페인 정제.<br>• <i>음산한 광기</i>의 지속 시간을 <b><span class=\"Highlight1\">+10초</span></b> <b>연장</b>합니다.<br>• <i>음산한 광기</i>의 시작 이동 속도가 <b><span class=\"Highlight1\">0.6m/s</span></b> <b>감소</b>합니다.<br>• 성공적인 <i>광포한 베기</i>에 대해 중첩 가능한 <b>+100</b> 추가 블러드포인트를, 최대 <b><span class=\"Highlight3\">+500</span></b>까지 부여합니다.",
+  "desc_text": "시험이나 진 빠지는 활동을 위해 특별히 예민하게 만들어주는 고카페인 정제. 음산한 광기의 지속 시간을 +10초 연장합니다. 음산한 광기의 시작 이동 속도가 0.6m/s 감소합니다. 성공적인 광포한 베기에 대해 중첩 가능한 +100 추가 블러드포인트를, 최대 +500까지 부여합니다.",
+  "search_blob": "잠 깨는 약 Never-Sleep Pills 시험이나 진 빠지는 활동을 위해 특별히 예민하게 만들어주는 고카페인 정제. 음산한 광기의 지속 시간을 +10초 연장합니다. 음산한 광기의 시작 이동 속도가 0.6m/s 감소합니다. 성공적인 광포한 베기에 대해 중첩 가능한 +100 추가 블러드포인트를, 최대 +500까지 부여합니다. Highly caffeinated tablets to make you extra sharp for exams or draining activities. Extends the duration of Feral Frenzy by +10 seconds. Reduces the starting Movement speed of Feral Frenzy by -0.6 m/s. Grants a stack-able +100 bonus Bloodpoints for successful Feral Slashes, up to a maximum of +500."
  },
  {
   "id": "Joey's_Mix_Tape",
@@ -11665,26 +11665,26 @@
   "killer_id": "The_Terrifier",
   "name_en": "Wacky Jacks",
   "rarity": "very_rare",
-  "desc_html_en": "<i><span class=\"FlavorText\">\"110% of your recommended daily intake of sugar.\"</span></i><br><br>• Reduces maximum possible <b>Deadliness</b> points by <b><span class=\"Highlight1\">-1 point</span></b> to <b><span class=\"Highlight1\">5 points</span></b>.",
-  "desc_text_en": "\"110% of your recommended daily intake of sugar.\" Reduces maximum possible Deadliness points by -1 point to 5 points.",
+  "desc_html_en": "<i><span class=\"FlavorText\">\"110% of your recommended daily intake of sugar.\"</span></i><br><br>• Reduces maximum possible <b>Deadliness</b> points by <b><span class=\"Highlight1\">-1 point</span></b> to <b><span class=\"Highlight1\">4 points</span></b>.",
+  "desc_text_en": "\"110% of your recommended daily intake of sugar.\" Reduces maximum possible Deadliness points by -1 point to 4 points.",
   "icon_file": "icons/addon/T_UI_iconAddon_WackyJacks.webp",
   "name": "와키 잭스",
-  "desc_html": "장난감의 살상력 목표 상한이 1 낮아져 최대 5가 됩니다.",
-  "desc_text": "장난감의 살상력 목표 상한이 1 낮아져 최대 5가 됩니다.",
-  "search_blob": "와키 잭스 Wacky Jacks 장난감의 살상력 목표 상한이 1 낮아져 최대 5가 됩니다. \"110% of your recommended daily intake of sugar.\" Reduces maximum possible Deadliness points by -1 point to 5 points."
+  "desc_html": "장난감의 살상력 목표 상한이 1 낮아져 최대 4가 됩니다.",
+  "desc_text": "장난감의 살상력 목표 상한이 1 낮아져 최대 4가 됩니다.",
+  "search_blob": "와키 잭스 Wacky Jacks 장난감의 살상력 목표 상한이 1 낮아져 최대 4가 됩니다. \"110% of your recommended daily intake of sugar.\" Reduces maximum possible Deadliness points by -1 point to 4 points."
  },
  {
   "id": "Duct_Tape",
   "killer_id": "The_Terrifier",
   "name_en": "Duct Tape",
   "rarity": "ultra_rare",
-  "desc_html_en": "<i><span class=\"FlavorText\">\"Made for restraining victims but could probably be used to keep things in place.\"</span></i><br><br>• Equipping a <b>Toy</b> within <b><span class=\"Highlight1\">0.5 seconds</span></b> of opening the <b>Bag of Toys</b> reduces its cool-down by <b><span class=\"Highlight1\">-4 seconds</span></b>.",
-  "desc_text_en": "\"Made for restraining victims but could probably be used to keep things in place.\" Equipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -4 seconds.",
+  "desc_html_en": "<i><span class=\"FlavorText\">\"Made for restraining victims but could probably be used to keep things in place.\"</span></i><br><br>• Equipping a <b>Toy</b> within <b><span class=\"Highlight1\">0.5 seconds</span></b> of opening the <b>Bag of Toys</b> reduces its cool-down by <b><span class=\"Highlight1\">-3 seconds</span></b>.",
+  "desc_text_en": "\"Made for restraining victims but could probably be used to keep things in place.\" Equipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -3 seconds.",
   "icon_file": "icons/addon/T_UI_iconAddon_DuctTape.webp",
   "name": "덕트 테이프",
-  "desc_html": "장난감 주머니를 연 뒤 0.5초 이내에 장난감을 장착하면 주머니의 재사용 대기시간이 4초 감소합니다.",
-  "desc_text": "장난감 주머니를 연 뒤 0.5초 이내에 장난감을 장착하면 주머니의 재사용 대기시간이 4초 감소합니다.",
-  "search_blob": "덕트 테이프 Duct Tape 장난감 주머니를 연 뒤 0.5초 이내에 장난감을 장착하면 주머니의 재사용 대기시간이 4초 감소합니다. \"Made for restraining victims but could probably be used to keep things in place.\" Equipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -4 seconds."
+  "desc_html": "장난감 주머니를 연 뒤 0.5초 이내에 장난감을 장착하면 주머니의 재사용 대기시간이 3초 감소합니다.",
+  "desc_text": "장난감 주머니를 연 뒤 0.5초 이내에 장난감을 장착하면 주머니의 재사용 대기시간이 3초 감소합니다.",
+  "search_blob": "덕트 테이프 Duct Tape 장난감 주머니를 연 뒤 0.5초 이내에 장난감을 장착하면 주머니의 재사용 대기시간이 3초 감소합니다. \"Made for restraining victims but could probably be used to keep things in place.\" Equipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -3 seconds."
  },
  {
   "id": "The_Ninth_Circle",

@@ -30,12 +30,15 @@
   "dataset": "killers",
   "id": "The_Judgment",
   "field": "power_html_en",
-  "reviewed": "2026-09-21",
+  "reviewed": "2026-12-27",
   "source_url": "https://store.steampowered.com/news/app/381210/view/683012290458421393",
-  "expected_text_sha256": "4d31e95467d76aa8f16b4673d9745f3c7c4baade609654f14986b6d15ccc0112",
-  "corrected_text_sha256": "3ed39475dd27284443901e8823d5f68fee7ee1015a97fc0d4792a5b36e1518ba",
+  "expected_text_sha256": "1f9c63d5e8155bd303796ec38a37c4b6bb03635cd980f12b462f70ce23cd030a",
+  "corrected_text_sha256": "27971dbfacadf7c587361a4a6eceb6cbdc083aa46da4a29b1a400d4fac05b632",
   "replace": [],
-  "append_html": "<br><br><b>Exile rescue — 10.1.2 update</b><br>• Survivors rescued from Exile respawn at least 32 metres away from The Judgment and are immune to Divine Light for 1 second."
+  "append_html": "<br><br><b>Exile rescue — 10.1.2 update</b><br>• Survivors rescued from Exile respawn at least 32 metres away from The Judgment and are immune to Divine Light for 1 second.",
+  "additional_source_urls": [
+   "https://store.steampowered.com/news/app/381210/view/716798261583677551"
+  ]
  },
  {
   "dataset": "perks",
@@ -76,21 +79,6 @@
    [
     "24 metres</b> from",
     "24 metres</b> away from"
-   ]
-  ]
- },
- {
-  "dataset": "perks",
-  "id": "Dark_Sense",
-  "field": "desc_html_en",
-  "reviewed": "2026-12-02",
-  "source_url": "https://store.steampowered.com/news/app/381210/view/692027037309730972",
-  "expected_text_sha256": "c45abd476b6bb70f43863872a7abef2bc53ac25ffb8f6d1cb4e27625d185bad6",
-  "corrected_text_sha256": "70de7faa9aed90131f38cb6144766a4c4a3606a569177509d9ae7fba6c5ec919",
-  "replace": [
-   [
-    "24 metres",
-    "20 metres"
    ]
   ]
  },
@@ -148,10 +136,10 @@
   "dataset": "killers",
   "id": "The_Terrifier",
   "field": "power_html_en",
-  "reviewed": "2026-12-02",
+  "reviewed": "2026-12-27",
   "source_url": "https://store.steampowered.com/news/app/381210/view/692027037309730972",
-  "expected_text_sha256": "d6ef73ea77c9e72fda2c7ea342a7fd19eeef70c296478125d6ea749b04602890",
-  "corrected_text_sha256": "07d4a605a1d59ce502a0e6f63a8b6c54840ac2f3e2ce804537115e2a6f688b14",
+  "expected_text_sha256": "9d60d55220c7fa8ca1dcab8f7c541c970d4e00e603a91141b49434b768910619",
+  "corrected_text_sha256": "9bbedbf56ec61de179c17a2d79210bac86a7593c33c09690e81f3e25fddb1179",
   "replace": [
    [
     "select <b><span class=\"Highlight1\">2</span></b> random",
@@ -170,11 +158,7 @@
     "The flames persist for up to <b>6 seconds</b>. Survivors are immune to the flames for 8 seconds after escaping the Killer’s grasp or being unhooked."
    ],
    [
-    "range of <b>2 metres</b>",
-    "range of <b>5 metres</b>"
-   ],
-   [
-    "within <b>8 metres</b> and a <b>160 metre</b> forward range",
+    "within <b>8 metres</b> and a <b><span class=\"FlavorText\">160 metre</span></b> forward range",
     "within <b>6 metres</b> and along an unlimited forward range"
    ],
    [
@@ -188,9 +172,16 @@
    [
     "is left at the impact point.",
     "is left at the impact point. Hitting a wall below 8 metres also creates a puddle at its base."
+   ],
+   [
+    "can hit multiple Survivors at once and can hit over short obstacles.",
+    "can hit multiple Survivors in one swing and continues swinging through obstructions, including short obstacles."
    ]
   ],
-  "append_html": ""
+  "append_html": "<br><br><b>Endurance</b> prevents damage but allows the most recent Torture effect to apply.",
+  "additional_source_urls": [
+   "https://store.steampowered.com/news/app/381210/view/692027738464192952"
+  ]
  },
  {
   "dataset": "perks",
@@ -218,5 +209,57 @@
     ">+15 %<"
    ]
   ]
+ },
+ {
+  "dataset": "killers",
+  "id": "The_Wraith",
+  "field": "power_html_en",
+  "source_url": "https://store.steampowered.com/news/app/381210/view/716798261583675971",
+  "replace": [],
+  "append_html": "<br><br>The Wraith's base Terror Radius is <b>24 metres</b>.",
+  "reviewed": "2026-12-27",
+  "expected_text_sha256": "0160c0ac878f628bc703ad12f35ed33f71c5cb84cd3ccaf057dee9d5fdd2f694",
+  "corrected_text_sha256": "4f77290e7be11b5967c0f19d68df3459f8cbd2830df6d78225aa2acfca19561a"
+ },
+ {
+  "dataset": "killers",
+  "id": "The_Mastermind",
+  "field": "power_html_en",
+  "source_url": "https://store.steampowered.com/news/app/381210/view/716798261583677551",
+  "replace": [
+   [
+    "2 Tokens</span></b>.",
+    "2 Tokens</span></b>.<br>Each Survivor infected with Uroboros reduces the Virulent Bound cooldown by <b>0.55 seconds</b>."
+   ]
+  ],
+  "reviewed": "2026-12-27",
+  "expected_text_sha256": "fe396205b2e0e3dd53eaa79cc30d99374627e3f52c5502b23c185612623e70be",
+  "corrected_text_sha256": "2452fab4eeab404e85ee9d8480ab909cd868fd837765231ffc16eff56e8db53d"
+ },
+ {
+  "dataset": "killers",
+  "id": "The_Skull_Merchant",
+  "field": "power_html_en",
+  "source_url": "https://store.steampowered.com/news/app/381210/view/716798261583677551",
+  "replace": [
+   [
+    "bring up her <i>Radar</i>.",
+    "bring up her <i>Radar</i>. Raising the Radar takes 0.3 seconds. The Drone inspection angle is 30° and the action cooldown while inspecting is 0.5 seconds."
+   ],
+   [
+    "to deploy a <b>Drone</b>:",
+    "to deploy a <b>Drone</b>. Drones initialize in 0.1 seconds and deployment has a 6-second cooldown."
+   ],
+   [
+    "through a unique mini-game:",
+    "through a unique mini-game lasting up to 10 seconds:"
+   ]
+  ],
+  "additional_source_urls": [
+   "https://store.steampowered.com/news/app/381210/view/716798261583675971"
+  ],
+  "reviewed": "2026-12-27",
+  "expected_text_sha256": "101ad201098b5908c4ad05829e559a766e6a02ad3a5f111a44b9edaa464c53da",
+  "corrected_text_sha256": "6d5033d160fa114d5b0af85d88244a2d1155ce1ba9a08e18bada26b4ce6a7559"
  }
 ]

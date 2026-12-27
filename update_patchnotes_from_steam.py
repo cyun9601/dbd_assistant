@@ -32,7 +32,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # 패치노트로 볼 글 — "10.1.0 | PTB Patch Notes", "10.0.1", "9.6.2 | Bugfix Patch" 등
 VERSION_RE = re.compile(r'\b(\d+\.\d+\.\d+[a-z]?)\b', re.I)
-NOTE_TITLE_RE = re.compile(r'^\s*\d+\.\d+\.\d+|patch notes|bugfix patch', re.I)
+NOTE_TITLE_RE = re.compile(r'^\s*\d+\.\d+\.\d+|patch notes|bugfix patch|^live balance update\b', re.I)
+
+# Steam의 날짜형 공지는 위키의 패치 번호로 연결한다. 미등록 공지도 제목으로 표시된다.
+BALANCE_VERSIONS = {
+    "716798261583675971": "10.3.2a",
+    "716798261583677551": "10.3.2b",
+}
 
 
 def fetch(url, retries=3):
@@ -206,7 +212,7 @@ def main():
         changed = perks_changed(blocks, idx)
         patches.append({
             "id": gid,
-            "version": ver.group(1) if ver else "",
+            "version": ver.group(1) if ver else BALANCE_VERSIONS.get(gid, ""),
             "title": title,
             "date": date,
             "ptb": bool(re.search(r'\bPTB\b', title, re.I)),

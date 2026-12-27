@@ -20,6 +20,18 @@ class PatchParserTests(unittest.TestCase):
     def test_hotfix_suffix_is_preserved(self):
         self.assertEqual(steam.VERSION_RE.search('10.1.2a | Patch Notes')[1], '10.1.2a')
 
+    def test_live_balance_announcements_without_version_numbers(self):
+        self.assertRegex('Live Balance Update | January 7, 2027', steam.NOTE_TITLE_RE)
+        self.assertNotRegex('Developer Update | December 2026', steam.NOTE_TITLE_RE)
+        notes = {p['date']: p for p in read('patchnotes.json')['patches']}
+        for date, version in [('2026-12-10', '10.3.2a'), ('2026-12-17', '10.3.2b')]:
+            note = notes[date]
+            self.assertRegex(note['title'], steam.NOTE_TITLE_RE)
+            self.assertEqual(steam.BALANCE_VERSIONS[note['id']], version)
+            self.assertEqual(note['version'], version)
+            self.assertFalse(note['ptb'])
+            self.assertEqual(note['perk_updates'], [])
+
     def test_reworks_inline_descriptions_and_subheadings(self):
         body = ('[h3][b]Perk Updates[/b][/h3][h3][b]Survivor perks[/b][/h3]'
                 '[list][*][p][b]Small Game[/b] [i](Rework)[/i][/p][/*]'
@@ -161,6 +173,29 @@ class UpdatedDatasetTests(unittest.TestCase):
             self.assertIn(ko, self.by_id[pid]['desc_text'])
             self.assertIn(en, self.by_id[pid]['desc_text_en'])
         self.assertEqual(set(read('tags.json')['perks']), set(self.by_id))
+
+    def test_december_balance_followup_and_addons(self):
+        killers = {k['id']: k for k in read('killers.json')}
+        for kid, ko, en in [
+            ('The_Legion', '5.4m/s', '5.4 m/s'),
+            ('The_Legion', '14초', '14 seconds'),
+            ('The_Judgment', '45초 동안 광신', '45 seconds after sending'),
+            ('The_Judgment', '7초의 재사용', '7 second cool-down'),
+            ('The_Mastermind', '0.55초', '0.55 seconds'),
+            ('The_Wraith', '1.1초', '1.1 seconds'),
+            ('The_Skull_Merchant', '20초 동안 비활성화', '20 seconds'),
+            ('The_Skull_Merchant', '45초의 배터리', 'Battery life of 45 seconds'),
+            ('The_Skull_Merchant', '4초 동안 살인마 직감', 'Killer Instinct for 4 seconds'),
+            ('The_Terrifier', '재사용 대기시간 8초', '8 second cool-down'),
+        ]:
+            self.assertIn(ko, killers[kid]['power_text'], kid)
+            self.assertIn(en, killers[kid]['power_text_en'], kid)
+        addons = {a['id']: a for a in read('addons.json')}
+        for aid, ko, en in [('Duct_Tape', '3초 감소', '-3 seconds'),
+                            ('Wacky_Jacks', '최대 4', 'to 4 points'),
+                            ('Never-Sleep_Pills', '0.6m/s 감소', '-0.6 m/s')]:
+            self.assertIn(ko, addons[aid]['desc_text'], aid)
+            self.assertIn(en, addons[aid]['desc_text_en'], aid)
 
     def test_live_changes_are_ignored_once_the_patch_is_released(self):
         self.assertEqual(wiki.live_changes('10.2.0', 'BorrowedTime', released={'10.2.0'}), (None, None))
