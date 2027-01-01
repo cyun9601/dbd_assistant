@@ -155,6 +155,26 @@ class UpdatedDatasetTests(unittest.TestCase):
         cls.notes = read('patchnotes.json')
         cls.by_id = {p['id']: p for p in cls.perks}
 
+    def test_chucky_public_and_licensed_names_share_perk_ids(self):
+        index = steam.perk_index()
+        glossary = read('glossary.json')['chucky_general_perks']
+        for pid, nl_id, name, old_ko, old_en in [
+            ('K34P01', 244, 'Hex: Eye for an Eye', '주술: 같이 놀자', 'Hex: Two Can Play'),
+            ('K34P02', 245, 'One-Track Mind', '영원한 친구', "Friends 'til the End"),
+            ('K34P03', 246, 'Gaining Steam', '건전지 포함', 'Batteries Included'),
+        ]:
+            with self.subTest(pid=pid):
+                p = self.by_id[pid]
+                self.assertEqual((p['name'], p['name_en']), (glossary[name], name))
+                self.assertEqual((p['owner'], p['owner_en']), ('public', 'public'))
+                self.assertEqual(p['nl_id'], nl_id)
+                self.assertEqual(p['former_names'][0], old_ko)
+                self.assertEqual(p['former_names_en'][0], old_en)
+                self.assertIn('처키', p['aliases'])
+                self.assertTrue((ROOT / p['icon_file']).is_file())
+                for variant in (name, old_en):
+                    self.assertEqual(index[steam.nkey(variant)], pid)
+
     def test_archive_preserves_english_and_korean_blocks(self):
         notes = self.notes['patches']
         self.assertEqual(len(notes), len({p['id'] for p in notes}))

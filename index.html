@@ -599,6 +599,11 @@ const dispDesc = (perk) => {
 };
 function ownerLabel(p) {
   const o = (dispLang === "en") ? (p.owner_en || p.owner) : p.owner;
+  if (p.licensed_character) {
+    return dispLang === "en"
+      ? `Public · ${p.licensed_character_en} owners see “${p.former_names_en[0]}”`
+      : `공용 · ${p.licensed_character} 보유 시 ‘${p.former_names[0]}’`;
+  }
   if (o === "public" || o === "공용") return dispLang === "en" ? "Public" : "공용";
   return o;
 }

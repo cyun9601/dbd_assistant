@@ -76,8 +76,7 @@ function createMapPanel(root, count, escape) {
     root.innerHTML = `<section id="mapPanel">
       <div class="map-head"><h2>맵별 생존율</h2><button class="btn" id="mapRefresh">↻ 새로고침</button></div>
       <div class="map-hint"><div id="mapPeriod"></div><div id="mapStatus" role="status"></div>
-        <a href="https://nightlight.gg/maps" target="_blank" rel="noopener">NightLight ↗</a>에 업로드된 경기 기준 · 생존율 = 100% − 처치율<br>
-        탭을 열 때와 5분마다 조회합니다. 수치는 NightLight가 집계를 갱신할 때 바뀝니다.</div>
+        <a href="https://nightlight.gg/maps" target="_blank" rel="noopener">NightLight ↗</a>에 업로드된 경기 기준 · 생존율 = 100% − 처치율</div>
       <div class="map-tools">
         <input type="search" id="mapQuery" aria-label="맵 또는 영역 검색" placeholder="맵 또는 영역 검색 · 한국어 / 영어">
         <select id="mapMin" aria-label="최소 경기 수"><option value="0">전체 경기 수</option><option value="30">30경기 이상</option><option value="100">100경기 이상</option><option value="200">200경기 이상</option></select>

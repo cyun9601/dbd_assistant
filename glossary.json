@@ -5,6 +5,11 @@
   "translate_killers.py 가 이 파일을 읽어 LLM 시스템 프롬프트의 용어집을 생성한다.",
   "용어를 바꾸면 기존 데이터(perks.json/killers.json/addons.json)의 해당 용어도 함께 치환할 것."
  ],
+ "chucky_general_perks": {
+  "Hex: Eye for an Eye": "주술: 눈에는 눈",
+  "One-Track Mind": "한 우물만 파기",
+  "Gaining Steam": "기세를 타고"
+ },
  "core": {
   "Killer": "살인마",
   "Survivor": "생존자",

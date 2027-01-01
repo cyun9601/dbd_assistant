@@ -190,26 +190,34 @@
  {
   "id": "K34P03",
   "role": "killer",
-  "name": "건전지 포함",
-  "name_en": "Batteries Included ",
-  "owner": "착한 아이",
-  "owner_en": "The Good Guy",
-  "slug": "batteries-included",
-  "icon_file": "icons/killer/iconPerks_batteriesIncluded.webp",
-  "desc_html": "<i><span class=\"FlavorText\">\"인간과 기계의 중간쯤에 있다는 것에도 장점은 있습니다.\"</span></i>\n완료된 발전기로부터 <b><span class=\"Highlight1\">16 미터</span></b> 이내에 있는 동안 다음 효과의 혜택을 받습니다:<br><br>• <b><span class=\"Highlight1\">+5 %</span></b>의 <i><b>가속</b></i> <b>상태 효과</b>를 부여합니다.<br>• 이 효과는 <b><span class=\"Highlight1\">1</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">5</span></b> <b>초</b> 동안 잔존합니다.\n\n<i><span class=\"FlavorText\">\"서프라이즈! 내가 보고 싶었어, 앤디?\" — 처키</span></i>",
-  "desc_text": "\"인간과 기계의 중간쯤에 있다는 것에도 장점은 있습니다.\" 완료된 발전기로부터 16 미터 이내에 있는 동안 다음 효과의 혜택을 받습니다: +5 %의 가속 상태 효과를 부여합니다. 이 효과는 1/3/5 초 동안 잔존합니다. \"서프라이즈! 내가 보고 싶었어, 앤디?\" — 처키",
+  "name": "기세를 타고",
+  "name_en": "Gaining Steam",
+  "owner": "public",
+  "owner_en": "public",
+  "slug": "gaining-steam",
+  "icon_file": "icons/killer/IconPerks_GainingSteam.webp",
+  "desc_html": "수리가 완료된 발전기에서 <b>16미터</b> 이내에 있으면 <b>5%</b>의 <b>신속</b> 상태 효과를 얻는다.<br><br>범위를 벗어난 후에도 효과가 <b><span class=\"Highlight1\">1</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">5</span></b>초 동안 지속된다.<br><br><i><span class=\"FlavorText\">\"기운 좀 차려야겠어.\" — 잃어버린 테이프: 브랜슨</span></i>",
+  "desc_text": "수리가 완료된 발전기에서 16미터 이내에 있으면 5%의 신속 상태 효과를 얻는다. 범위를 벗어난 후에도 효과가 1/3/5초 동안 지속된다. \"기운 좀 차려야겠어.\" — 잃어버린 테이프: 브랜슨",
   "desc_html_en": "While within <b><span class=\"Highlight1\">16 metres</span></b> of a completed Generator, you benefit from the following effect:<br>• Grants a <b><span class=\"Highlight1\">+5 %</span></b> <i><b>Haste</b></i> <b>Status Effect</b>.<br>• This effect lingers for <b><span class=\"Highlight1\">1</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">5</span></b> <b>second(s)</b>.\n<i><span class=\"FlavorText\">\"I need a pick-me-up.\" — The Lost Tapes: Branson</span></i>",
   "desc_text_en": "While within 16 metres of a completed Generator, you benefit from the following effect: Grants a +5 % Haste Status Effect. This effect lingers for 1/3/5 second(s). \"I need a pick-me-up.\" — The Lost Tapes: Branson",
-  "search_blob": "건전지 포함 착한 아이 \"인간과 기계의 중간쯤에 있다는 것에도 장점은 있습니다.\" 완료된 발전기로부터 16 미터 이내에 있는 동안 다음 효과의 혜택을 받습니다: +5 %의 가속 상태 효과를 부여합니다. 이 효과는 1/3/5 초 동안 잔존합니다. \"서프라이즈! 내가 보고 싶었어, 앤디?\" — 처키",
+  "search_blob": "기세를 타고 public 건전지 포함 배터리 처키 착한 아이 Chucky The Good Guy 수리가 완료된 발전기에서 16미터 이내에 있으면 5%의 신속 상태 효과를 얻는다. 범위를 벗어난 후에도 효과가 1/3/5초 동안 지속된다. \"기운 좀 차려야겠어.\" — 잃어버린 테이프: 브랜슨",
   "nl_id": 246,
   "usage": 2.22,
   "aliases": [
-   "배터리"
+   "배터리",
+   "처키",
+   "착한 아이",
+   "Chucky",
+   "The Good Guy"
   ],
-  "former_names": [],
+  "former_names": [
+   "건전지 포함"
+  ],
   "former_names_en": [
-   "Gaining Steam"
-  ]
+   "Batteries Included"
+  ],
+  "licensed_character": "처키",
+  "licensed_character_en": "Chucky"
  },
  {
   "id": "Bitter_Murmur",
@@ -1583,26 +1591,34 @@
  {
   "id": "K34P02",
   "role": "killer",
-  "name": "영원한 친구 ",
-  "name_en": "Friends ‘Til the End ",
-  "owner": "착한 아이",
-  "owner_en": "The Good Guy",
-  "slug": "friends-til-the-end",
-  "icon_file": "icons/killer/iconPerks_friendsTillTheEnd.webp",
-  "desc_html": "<i><span class=\"FlavorText\">\"당신과 표적 사이를 가로막는 자는 누구든 죽일 것이다.\"</span></i>\n<i><b>집착 대상</b></i>이(가) 아닌 생존자를 갈고리에 걸면 <b><i>집착 대상</i></b>에게 다음 효과가 적용됩니다:<br><br>• 그들의 오라가 <b><span class=\"Highlight1\">6</span></b>/<b><span class=\"Highlight2\">8</span></b>/<b><span class=\"Highlight3\">10</span></b> <b>초</b> 동안 드러납니다.<br>• 그들에게 <i><b>약점 노출</b></i> <b>효과</b>을(를) <b><span class=\"Highlight1\">20초</span></b> 동안 부여합니다.\n\n<b><i>집착 대상</i></b>을(를) 갈고리에 걸면 무작위 생존자에게 다음 효과가 적용됩니다:<br>• 해당 생존자가 비명을 지르며 자신의 위치를 살인마에게 드러냅니다.<br>• 그들이 새로운 <b><i>집착 대상</i></b>이(가) 됩니다.\n\n<i>한 번에 한 명의 생존자에게만 <b>집착</b>할 수 있습니다.</i>\n<i><span class=\"FlavorText\">\"신선한 먹잇감을 준비해 뒀는데, 이번엔 네가 망치게 두지 않을 거야!\" — 처키</span></i>",
-  "desc_text": "\"당신과 표적 사이를 가로막는 자는 누구든 죽일 것이다.\" 집착 대상이(가) 아닌 생존자를 갈고리에 걸면 집착 대상에게 다음 효과가 적용됩니다: 그들의 오라가 6/8/10 초 동안 드러납니다. 그들에게 약점 노출 효과을(를) 20초 동안 부여합니다. 집착 대상을(를) 갈고리에 걸면 무작위 생존자에게 다음 효과가 적용됩니다: 해당 생존자가 비명을 지르며 자신의 위치를 살인마에게 드러냅니다. 그들이 새로운 집착 대상이(가) 됩니다. 한 번에 한 명의 생존자에게만 집착할 수 있습니다. \"신선한 먹잇감을 준비해 뒀는데, 이번엔 네가 망치게 두지 않을 거야!\" — 처키",
+  "name": "한 우물만 파기",
+  "name_en": "One-Track Mind",
+  "owner": "public",
+  "owner_en": "public",
+  "slug": "one-track-mind",
+  "icon_file": "icons/killer/IconPerks_OneTrackMind.webp",
+  "desc_html": "<b>집착 대상</b>이 아닌 생존자를 갈고리에 걸면 집착 대상에게 다음 효과가 적용된다.<br><br>• 집착 대상의 <b>오라</b>가 <b><span class=\"Highlight1\">6</span></b>/<b><span class=\"Highlight2\">8</span></b>/<b><span class=\"Highlight3\">10</span></b>초 동안 보인다.<br>• 집착 대상이 <b>20초</b> 동안 <b>노출</b> 상태가 된다.<br><br>집착 대상을 갈고리에 걸면 다른 생존자 한 명이 무작위로 선택되어 비명을 지르며 자신의 위치를 드러내고 새로운 <b>집착 대상</b>이 된다.<br><br>동시에 한 명의 생존자에게만 집착할 수 있다.<br><br><i><span class=\"FlavorText\">\"가서 딴 사람이나 괴롭혀!\" — 잃어버린 테이프: 타이</span></i>",
+  "desc_text": "집착 대상이 아닌 생존자를 갈고리에 걸면 집착 대상에게 다음 효과가 적용된다. 집착 대상의 오라가 6/8/10초 동안 보인다. 집착 대상이 20초 동안 노출 상태가 된다. 집착 대상을 갈고리에 걸면 다른 생존자 한 명이 무작위로 선택되어 비명을 지르며 자신의 위치를 드러내고 새로운 집착 대상이 된다. 동시에 한 명의 생존자에게만 집착할 수 있다. \"가서 딴 사람이나 괴롭혀!\" — 잃어버린 테이프: 타이",
   "desc_html_en": "When you hook any Survivors that is not the <i><b>Obsession</b></i>, the following effects apply to the <b><i>Obsession</i></b>:<br>• Their Aura is revealed for <b><span class=\"Highlight1\">6</span></b>/<b><span class=\"Highlight2\">8</span></b>/<b><span class=\"Highlight3\">10</span></b> <b>seconds</b>.<br>• They suffer from the <i><b>Exposed</b></i> <b>Status Effect</b> for <b><span class=\"Highlight1\">20 seconds</span></b>.\nWhen you hook the <b><i>Obsession</i></b>, the following effects apply to a random Survivor:<br><br>• Causes the Survivor to scream and reveal their location to the Killer.<br>• They become the new <b><i>Obsession</i></b>.\n<i>You can only be <b>obsessed</b> with one Survivor at a time.</i><br><br><i><span class=\"FlavorText\">\"Go mess with somebody else!\" — The Lost Tapes: Ty</span></i>",
   "desc_text_en": "When you hook any Survivors that is not the Obsession, the following effects apply to the Obsession: Their Aura is revealed for 6/8/10 seconds. They suffer from the Exposed Status Effect for 20 seconds. When you hook the Obsession, the following effects apply to a random Survivor: Causes the Survivor to scream and reveal their location to the Killer. They become the new Obsession. You can only be obsessed with one Survivor at a time. \"Go mess with somebody else!\" — The Lost Tapes: Ty",
-  "search_blob": "영원한 친구  착한 아이 \"당신과 표적 사이를 가로막는 자는 누구든 죽일 것이다.\" 집착 대상이(가) 아닌 생존자를 갈고리에 걸면 집착 대상에게 다음 효과가 적용됩니다: 그들의 오라가 6/8/10 초 동안 드러납니다. 그들에게 약점 노출 효과을(를) 20초 동안 부여합니다. 집착 대상을(를) 갈고리에 걸면 무작위 생존자에게 다음 효과가 적용됩니다: 해당 생존자가 비명을 지르며 자신의 위치를 살인마에게 드러냅니다. 그들이 새로운 집착 대상이(가) 됩니다. 한 번에 한 명의 생존자에게만 집착할 수 있습니다. \"신선한 먹잇감을 준비해 뒀는데, 이번엔 네가 망치게 두지 않을 거야!\" — 처키",
+  "search_blob": "한 우물만 파기 public 영원한 친구 영친 처키 착한 아이 Chucky The Good Guy 집착 대상이 아닌 생존자를 갈고리에 걸면 집착 대상에게 다음 효과가 적용된다. 집착 대상의 오라가 6/8/10초 동안 보인다. 집착 대상이 20초 동안 노출 상태가 된다. 집착 대상을 갈고리에 걸면 다른 생존자 한 명이 무작위로 선택되어 비명을 지르며 자신의 위치를 드러내고 새로운 집착 대상이 된다. 동시에 한 명의 생존자에게만 집착할 수 있다. \"가서 딴 사람이나 괴롭혀!\" — 잃어버린 테이프: 타이",
   "nl_id": 245,
   "usage": 5.46,
   "aliases": [
-   "영친"
+   "영친",
+   "처키",
+   "착한 아이",
+   "Chucky",
+   "The Good Guy"
   ],
-  "former_names": [],
+  "former_names": [
+   "영원한 친구"
+  ],
   "former_names_en": [
-   "One-Track Mind"
-  ]
+   "Friends 'til the End"
+  ],
+  "licensed_character": "처키",
+  "licensed_character_en": "Chucky"
  },
  {
   "id": "K29P01",
@@ -2068,24 +2084,33 @@
  {
   "id": "K34P01",
   "role": "killer",
-  "name": "주술: 같이 놀자 ",
-  "name_en": "Hex: Two Can Play ",
-  "owner": "착한 아이",
-  "owner_en": "The Good Guy",
-  "slug": "hex-two-can-play",
-  "icon_file": "icons/killer/iconPerks_twoCanPlay.webp",
-  "desc_html": "<i><span class=\"FlavorText\">\"당신을 건드리는 자들에게 교훈을 가르치는 주술.\"</span></i>\n어떤 생존자든 당신을 총 <b><span class=\"Highlight1\">4</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">2</span></b> <b>회</b> 기절시키거나 실명시킬 때마다, 아직 <i>주술: 같이 놀자</i>에 연결된 주술 토템이 없고 시련장에 무효 토템이 적어도 하나 남아 있다면, <i>주술: 같이 놀자</i>가 무작위 토템에 활성화된다:<br><br>• 당신을 기절시키거나 실명시키는 모든 생존자에게 <b>실명</b>을 <b><span class=\"Highlight1\">1.5 초</span></b> 동안 가한다.<br>• 이는 운반 중인 생존자에게는 영향을 미치지 않는다.\n\n<i>주술 효과</i>는 생존자가 <b>주술 토템</b>에 호재를 부여하거나 정화할 때까지 지속되며, 그 후 남은 희생제 동안 비활성화된다.\n<i><span class=\"FlavorText\">\"이제부터 더 이상 착한 사람은 없어.\" — 처키</span></i>",
-  "desc_text": "\"당신을 건드리는 자들에게 교훈을 가르치는 주술.\" 어떤 생존자든 당신을 총 4/3/2 회 기절시키거나 실명시킬 때마다, 아직 주술: 같이 놀자에 연결된 주술 토템이 없고 시련장에 무효 토템이 적어도 하나 남아 있다면, 주술: 같이 놀자가 무작위 토템에 활성화된다: 당신을 기절시키거나 실명시키는 모든 생존자에게 실명을 1.5 초 동안 가한다. 이는 운반 중인 생존자에게는 영향을 미치지 않는다. 주술 효과는 생존자가 주술 토템에 호재를 부여하거나 정화할 때까지 지속되며, 그 후 남은 희생제 동안 비활성화된다. \"이제부터 더 이상 착한 사람은 없어.\" — 처키",
-  "desc_html_en": "Anytime you are stunned or blinded by any Survivor a total of <b><span class=\"Highlight1\">4</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">2</span></b> <b>times</b>, and if there is not yet a Hex Totem already associated with <i>Hex: Two Can Play</i> and there is at least one Dull Totem remaining in the Trial Grounds, <i>Hex: Two Can Play</i> activates on a random Totem:<br>• <b>Blinds</b> all Survivors who stun or blind you for <b><span class=\"Highlight1\">1.5 seconds</span></b>.<br>• This does not affect carried Survivors.\nThe <i>Hex Effects</i> persist until the <b>Hex Totem</b> is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.<br><br><i><span class=\"FlavorText\">\"When in doubt, hit ‘em with the highbeams!\" — The Lost Tapes: Cameron</span></i>",
-  "desc_text_en": "Anytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Two Can Play and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Two Can Play activates on a random Totem: Blinds all Survivors who stun or blind you for 1.5 seconds. This does not affect carried Survivors. The Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial. \"When in doubt, hit ‘em with the highbeams!\" — The Lost Tapes: Cameron",
-  "search_blob": "주술: 같이 놀자  착한 아이 \"당신을 건드리는 자들에게 교훈을 가르치는 주술.\" 어떤 생존자든 당신을 총 4/3/2 회 기절시키거나 실명시킬 때마다, 아직 주술: 같이 놀자에 연결된 주술 토템이 없고 시련장에 무효 토템이 적어도 하나 남아 있다면, 주술: 같이 놀자가 무작위 토템에 활성화된다: 당신을 기절시키거나 실명시키는 모든 생존자에게 실명을 1.5 초 동안 가한다. 이는 운반 중인 생존자에게는 영향을 미치지 않는다. 주술 효과는 생존자가 주술 토템에 호재를 부여하거나 정화할 때까지 지속되며, 그 후 남은 희생제 동안 비활성화된다. \"이제부터 더 이상 착한 사람은 없어.\" — 처키",
+  "name": "주술: 눈에는 눈",
+  "name_en": "Hex: Eye for an Eye",
+  "owner": "public",
+  "owner_en": "public",
+  "slug": "hex-eye-for-an-eye",
+  "icon_file": "icons/killer/IconPerks_HExEyeForAnEye.webp",
+  "desc_html": "생존자에게 총 <b><span class=\"Highlight1\">4</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">2</span></b>회 기절하거나 실명할 때마다, 이 퍽에 연결된 주술 토템이 없고 시련에 무효 토템이 남아 있으면 무작위 무효 토템 하나에 <i>주술: 눈에는 눈</i>이 활성화된다.<br><br>• 당신을 기절시키거나 실명시킨 생존자는 <b>1.5초</b> 동안 <b>실명</b>한다.<br>• 운반 중인 생존자에게는 적용되지 않는다.<br><br>효과는 생존자가 해당 <b>주술 토템</b>을 정화하거나 호재를 부여할 때까지 지속된다.<br><br><i><span class=\"FlavorText\">\"긴가민가할 땐 상향등을 확 켜 버려!\" — 잃어버린 테이프: 카메론</span></i>",
+  "desc_text": "생존자에게 총 4/3/2회 기절하거나 실명할 때마다, 이 퍽에 연결된 주술 토템이 없고 시련에 무효 토템이 남아 있으면 무작위 무효 토템 하나에 주술: 눈에는 눈이 활성화된다. 당신을 기절시키거나 실명시킨 생존자는 1.5초 동안 실명한다. 운반 중인 생존자에게는 적용되지 않는다. 효과는 생존자가 해당 주술 토템을 정화하거나 호재를 부여할 때까지 지속된다. \"긴가민가할 땐 상향등을 확 켜 버려!\" — 잃어버린 테이프: 카메론",
+  "desc_html_en": "Anytime you are stunned or blinded by any Survivor a total of <b><span class=\"Highlight1\">4</span></b>/<b><span class=\"Highlight2\">3</span></b>/<b><span class=\"Highlight3\">2</span></b> <b>times</b>, and if there is not yet a Hex Totem already associated with <i>Hex: Eye for an Eye</i> and there is at least one Dull Totem remaining in the Trial Grounds, <i>Hex: Eye for an Eye</i> activates on a random Totem:<br>• <b>Blinds</b> all Survivors who stun or blind you for <b><span class=\"Highlight1\">1.5 seconds</span></b>.<br>• This does not affect carried Survivors.\nThe <i>Hex Effects</i> persist until the <b>Hex Totem</b> is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.<br><br><i><span class=\"FlavorText\">\"When in doubt, hit ‘em with the highbeams!\" — The Lost Tapes: Cameron</span></i>",
+  "desc_text_en": "Anytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Eye for an Eye and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Eye for an Eye activates on a random Totem: Blinds all Survivors who stun or blind you for 1.5 seconds. This does not affect carried Survivors. The Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial. \"When in doubt, hit ‘em with the highbeams!\" — The Lost Tapes: Cameron",
+  "search_blob": "주술: 눈에는 눈 public 주술: 같이 놀자 처키 착한 아이 Chucky The Good Guy 생존자에게 총 4/3/2회 기절하거나 실명할 때마다, 이 퍽에 연결된 주술 토템이 없고 시련에 무효 토템이 남아 있으면 무작위 무효 토템 하나에 주술: 눈에는 눈이 활성화된다. 당신을 기절시키거나 실명시킨 생존자는 1.5초 동안 실명한다. 운반 중인 생존자에게는 적용되지 않는다. 효과는 생존자가 해당 주술 토템을 정화하거나 호재를 부여할 때까지 지속된다. \"긴가민가할 땐 상향등을 확 켜 버려!\" — 잃어버린 테이프: 카메론",
   "nl_id": 244,
   "usage": 0.27,
-  "aliases": [],
-  "former_names": [],
+  "aliases": [
+   "처키",
+   "착한 아이",
+   "Chucky",
+   "The Good Guy"
+  ],
+  "former_names": [
+   "주술: 같이 놀자"
+  ],
   "former_names_en": [
-   "Hex: Eye for an Eye"
-  ]
+   "Hex: Two Can Play"
+  ],
+  "licensed_character": "처키",
+  "licensed_character_en": "Chucky"
  },
  {
   "id": "K23P02",
